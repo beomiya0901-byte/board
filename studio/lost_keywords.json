@@ -1,0 +1,3557 @@
+{
+ "source": "블톡 유효키워드 리스트 · 빠진 키워드",
+ "blog": "beompercar",
+ "blogName": "범도리(beompercar)",
+ "level": "Lv 7",
+ "page": "https://blogtalk.io/service/valid-keyword-list",
+ "basedOn": "2026-12-07",
+ "prevCompare": "2026-11-29",
+ "refresh": "매주 월요일 갱신",
+ "collectedAt": "2026-12-07",
+ "totalNote": "지난주엔 노출됐다가 이번 주에 빠진 키워드 354개(지난주 182개). 지난주 순위 열(지난주 통합검색·블로그탭)은 블톡 화면에서 '-'로만 보여 담지 않았다(새로 들어온 블로그 수는 담았다).",
+ "validTotal": 598,
+ "enteredTotal": 144,
+ "lostTotal": 354,
+ "items": [
+  {
+   "kw": "맞춤법검사기",
+   "search": 7210200,
+   "publish": 20637,
+   "saturation": 0.29,
+   "newBlogs": 12,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "네이버지도",
+   "search": 4392300,
+   "publish": 187699,
+   "saturation": 4.27,
+   "newBlogs": 11,
+   "postTitle": "네이버지도 거리뷰 로드뷰, 모바일 네이버 지도 꿀팁",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471413407"
+  },
+  {
+   "kw": "네이버시계",
+   "search": 2868500,
+   "publish": 25087,
+   "saturation": 0.87,
+   "newBlogs": 5,
+   "postTitle": "네이버시계, 네이비즘보다 느릴까? 서버시간 초단위 설정 및 오차 비교",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224477311260"
+  },
+  {
+   "kw": "파파고",
+   "search": 2411300,
+   "publish": 5041,
+   "saturation": 0.21,
+   "newBlogs": 10,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "번역기",
+   "search": 1891200,
+   "publish": 48640,
+   "saturation": 2.57,
+   "newBlogs": 12,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "지도",
+   "search": 1140100,
+   "publish": 1017247,
+   "saturation": 89.22,
+   "newBlogs": 14,
+   "postTitle": "네이버지도 거리뷰 로드뷰, 모바일 네이버 지도 꿀팁",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224471413407"
+  },
+  {
+   "kw": "스마트플레이스",
+   "search": 979600,
+   "publish": 22102,
+   "saturation": 2.26,
+   "newBlogs": 10,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청과 리뷰 고객센터",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "디즈니플러스",
+   "search": 474100,
+   "publish": 37800,
+   "saturation": 7.97,
+   "newBlogs": 11,
+   "postTitle": "디즈니플러스 할인, 프리미엄 매달 4,760원 싸게 보는 법",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224479784472"
+  },
+  {
+   "kw": "네이버플레이스",
+   "search": 406500,
+   "publish": 127416,
+   "saturation": 31.34,
+   "newBlogs": 11,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청 완전 가이드",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "클로바노트",
+   "search": 298200,
+   "publish": 921,
+   "saturation": 0.31,
+   "newBlogs": 14,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "네이버스마트플레이스",
+   "search": 274600,
+   "publish": 15823,
+   "saturation": 5.76,
+   "newBlogs": 11,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청과 리뷰 고객센터",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "번역",
+   "search": 271000,
+   "publish": 160251,
+   "saturation": 59.13,
+   "newBlogs": 15,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "구글번역기",
+   "search": 266200,
+   "publish": 7768,
+   "saturation": 2.92,
+   "newBlogs": 10,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "네이버멤버십",
+   "search": 235700,
+   "publish": 42848,
+   "saturation": 18.18,
+   "newBlogs": 22,
+   "postTitle": "네이버멤버십 스튜던트 전환 차이점 놓치면 안 되는 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470595654"
+  },
+  {
+   "kw": "영어번역기",
+   "search": 222200,
+   "publish": 14492,
+   "saturation": 6.52,
+   "newBlogs": 7,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "한컴타자연습",
+   "search": 212100,
+   "publish": 255,
+   "saturation": 0.12,
+   "newBlogs": 14,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "카카오페이퀴즈",
+   "search": 203500,
+   "publish": 4846,
+   "saturation": 2.38,
+   "newBlogs": 16,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  },
+  {
+   "kw": "개인통관번호",
+   "search": 183500,
+   "publish": 8460,
+   "saturation": 4.61,
+   "newBlogs": 14,
+   "postTitle": "내 개인통관번호 조회 방법, 개인통관번호 재발급 신청 한눈에 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "개인통관번호조회",
+   "search": 174300,
+   "publish": 3878,
+   "saturation": 2.22,
+   "newBlogs": 11,
+   "postTitle": "내 개인통관번호 조회 방법, 발급 재발급 신청과 도용 주소 변경",
+   "postDate": "2026.11.05",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "구글드라이브",
+   "search": 138200,
+   "publish": 10587,
+   "saturation": 7.66,
+   "newBlogs": 9,
+   "postTitle": "구글드라이브 데스크탑 다운로드 동기화 설정, 용량 부족 해결법",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224481313518"
+  },
+  {
+   "kw": "갤럭시워치9",
+   "search": 111500,
+   "publish": 7111,
+   "saturation": 6.38,
+   "newBlogs": 14,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.15",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "갤럭시워치",
+   "search": 104100,
+   "publish": 18037,
+   "saturation": 17.33,
+   "newBlogs": 13,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.15",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "초시계",
+   "search": 89400,
+   "publish": 38455,
+   "saturation": 43.01,
+   "newBlogs": 5,
+   "postTitle": "네이버시계, 네이비즘보다 느릴까? 서버시간 초단위 설정 및 오차 비교",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224477311260"
+  },
+  {
+   "kw": "갤럭시핏4",
+   "search": 85600,
+   "publish": 2418,
+   "saturation": 2.82,
+   "newBlogs": 19,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "타자연습",
+   "search": 80180,
+   "publish": 4553,
+   "saturation": 5.68,
+   "newBlogs": 10,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "조지루시가습기",
+   "search": 79700,
+   "publish": 2358,
+   "saturation": 2.96,
+   "newBlogs": 12,
+   "postTitle": "조지루시 가습기 가열식 가습기 추천, 모델별 비교와 세척방법",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224485085261"
+  },
+  {
+   "kw": "디즈니플러스할인",
+   "search": 73510,
+   "publish": 5253,
+   "saturation": 7.15,
+   "newBlogs": 19,
+   "postTitle": "디즈니플러스 할인, 프리미엄 매달 4,760원 싸게 보는 법",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224479784472"
+  },
+  {
+   "kw": "서버시간",
+   "search": 70100,
+   "publish": 97329,
+   "saturation": 138.84,
+   "newBlogs": 6,
+   "postTitle": "네이버시계 초단위 밀리초 설정, 네이비즘 서버시간 오차 비교",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224477311260"
+  },
+  {
+   "kw": "스카이라이프",
+   "search": 67400,
+   "publish": 9356,
+   "saturation": 13.88,
+   "newBlogs": 15,
+   "postTitle": "스카이라이프 고객센터 전화번호 상담원 연결, 해지와 티비 안나옴 리모컨 해결",
+   "postDate": "2026.11.21",
+   "postUrl": "https://blog.naver.com/beompercar/224485401868"
+  },
+  {
+   "kw": "카카오페이퀴즈정답",
+   "search": 64420,
+   "publish": 4497,
+   "saturation": 6.98,
+   "newBlogs": 17,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  },
+  {
+   "kw": "y2mate",
+   "search": 56900,
+   "publish": 200,
+   "saturation": 0.35,
+   "newBlogs": 6,
+   "postTitle": "유튜브 음원추출 방법 y2mate, 음원다운로드 방법",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224471177529"
+  },
+  {
+   "kw": "노트북lm",
+   "search": 56000,
+   "publish": 1822,
+   "saturation": 3.25,
+   "newBlogs": 12,
+   "postTitle": "노트북lm 사용법, 제미나이 구글 노트북lm ppt 만들기와 무료 한도 구독료",
+   "postDate": "2026.11.22",
+   "postUrl": "https://blog.naver.com/beompercar/224486595864"
+  },
+  {
+   "kw": "한컴타자",
+   "search": 46360,
+   "publish": 345,
+   "saturation": 0.74,
+   "newBlogs": 8,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "수노",
+   "search": 45800,
+   "publish": 4961,
+   "saturation": 10.83,
+   "newBlogs": 15,
+   "postTitle": "수노 AI 무료 사용법, 요금제와 유튜브 저작권 수익화",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224479171348"
+  },
+  {
+   "kw": "수노ai",
+   "search": 34000,
+   "publish": 4694,
+   "saturation": 13.81,
+   "newBlogs": 12,
+   "postTitle": "수노 AI 무료 사용법, 요금제와 유튜브 저작권 수익화",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224479171348"
+  },
+  {
+   "kw": "네이버웨일",
+   "search": 31790,
+   "publish": 1967,
+   "saturation": 6.19,
+   "newBlogs": 11,
+   "postTitle": "네이버웨일 다운로드 방법부터 네이버웨일온 화상회의 설정 한눈에 정리",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224472541009"
+  },
+  {
+   "kw": "갤럭시핏",
+   "search": 30430,
+   "publish": 4727,
+   "saturation": 15.53,
+   "newBlogs": 16,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "스포티파이요금제",
+   "search": 25760,
+   "publish": 1121,
+   "saturation": 4.35,
+   "newBlogs": 12,
+   "postTitle": "스포티파이 요금제, 무료와 프리미엄 베이직 차이는?",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "조지루시",
+   "search": 25450,
+   "publish": 3096,
+   "saturation": 12.17,
+   "newBlogs": 14,
+   "postTitle": "조지루시 가습기 가열식 가습기 추천, 모델별 비교와 세척방법",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224485085261"
+  },
+  {
+   "kw": "통관번호",
+   "search": 24680,
+   "publish": 14703,
+   "saturation": 59.57,
+   "newBlogs": 8,
+   "postTitle": "내 개인통관번호 조회 방법, 발급 재발급 신청과 도용 주소 변경",
+   "postDate": "2026.11.05",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "gta6권장사양",
+   "search": 24600,
+   "publish": 1290,
+   "saturation": 5.24,
+   "newBlogs": 14,
+   "postTitle": "GTA6 권장사양, PC 출시일 전 플스5 용량과 프레임은?",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484544908"
+  },
+  {
+   "kw": "클로바",
+   "search": 19760,
+   "publish": 2145,
+   "saturation": 10.86,
+   "newBlogs": 10,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "쿠팡체험단하는법",
+   "search": 19230,
+   "publish": 5282,
+   "saturation": 27.47,
+   "newBlogs": 13,
+   "postTitle": "쿠팡 체험단 하는법, 신청 없이 초대받는 조건과 후기 기한은?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224470483103"
+  },
+  {
+   "kw": "한글타자연습",
+   "search": 18890,
+   "publish": 516,
+   "saturation": 2.73,
+   "newBlogs": 5,
+   "postTitle": "한컴 타자연습 무료 사이트, 다운로드 설치 없이 영어 한글 타자연습 방법",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "네이버플레이스등록",
+   "search": 17720,
+   "publish": 24777,
+   "saturation": 139.83,
+   "newBlogs": 12,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청 완전 가이드",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "공학용계산기",
+   "search": 15820,
+   "publish": 5004,
+   "saturation": 31.63,
+   "newBlogs": 11,
+   "postTitle": "카시오 공학용 계산기 추천, 솔브 속도 빠른 FX-570CW (FX-570EX 단종된 병행수입제품주의)",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224483194710"
+  },
+  {
+   "kw": "뮤즈",
+   "search": 14350,
+   "publish": 22900,
+   "saturation": 159.58,
+   "newBlogs": 12,
+   "postTitle": "메타뮤즈 앱 가입 방법 및 연동 완전 가이드",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476397391"
+  },
+  {
+   "kw": "타자",
+   "search": 13670,
+   "publish": 69242,
+   "saturation": 506.53,
+   "newBlogs": 13,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "카카오이모티콘",
+   "search": 12910,
+   "publish": 4297,
+   "saturation": 33.28,
+   "newBlogs": 15,
+   "postTitle": "카카오톡이모티콘샵 할인 안됨 해결, 카카오톡 이모티콘 싸게 사는 법",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "유튜브음원추출y2mate",
+   "search": 11880,
+   "publish": 177,
+   "saturation": 1.49,
+   "newBlogs": 5,
+   "postTitle": "유튜브 음원추출 방법 y2mate, 음원다운로드 방법",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224471177529"
+  },
+  {
+   "kw": "티켓팅시계",
+   "search": 11420,
+   "publish": 1180,
+   "saturation": 10.33,
+   "newBlogs": 2,
+   "postTitle": "네이버시계 초단위 밀리초 설정, 네이비즘 서버시간 오차 비교",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224477311260"
+  },
+  {
+   "kw": "바이트계산기",
+   "search": 10570,
+   "publish": 1653,
+   "saturation": 15.64,
+   "newBlogs": 6,
+   "postTitle": "글자수세기 계산기 사용법, 네이버 맞춤법검사기 함께 쓰는 법",
+   "postDate": "2026.11.05",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "템플릿",
+   "search": 7970,
+   "publish": 25081,
+   "saturation": 314.69,
+   "newBlogs": 14,
+   "postTitle": "가계부 캘린더 노션 하나로 끝! 무료 템플릿 사용법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224478387057"
+  },
+  {
+   "kw": "영상편집",
+   "search": 7080,
+   "publish": 123313,
+   "saturation": 1741.71,
+   "newBlogs": 16,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "한글글자수세기",
+   "search": 6530,
+   "publish": 2934,
+   "saturation": 44.93,
+   "newBlogs": 7,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "jonrp20pro",
+   "search": 6500,
+   "publish": 14,
+   "saturation": 0.22,
+   "newBlogs": 7,
+   "postTitle": "JONR P20 Pro 로봇청소기 내돈내산 후기, 가성비는 어떨까?",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224469569715"
+  },
+  {
+   "kw": "파파고이미지번역",
+   "search": 6360,
+   "publish": 600,
+   "saturation": 9.43,
+   "newBlogs": 13,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "네이버페이상품권",
+   "search": 6320,
+   "publish": 19899,
+   "saturation": 314.86,
+   "newBlogs": 8,
+   "postTitle": "N페이 상품권 할인 방법, 네이버페이로 최대 50% 할인받고 사는법",
+   "postDate": "2026.11.17",
+   "postUrl": "https://blog.naver.com/beompercar/224479887305"
+  },
+  {
+   "kw": "한컴타자연습사이트",
+   "search": 6270,
+   "publish": 138,
+   "saturation": 2.2,
+   "newBlogs": 10,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "카카오페이정답",
+   "search": 6200,
+   "publish": 5234,
+   "saturation": 84.42,
+   "newBlogs": 9,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  },
+  {
+   "kw": "겔럭시워치",
+   "search": 5580,
+   "publish": 5366,
+   "saturation": 96.16,
+   "newBlogs": 10,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "음원다운로드",
+   "search": 5520,
+   "publish": 3815,
+   "saturation": 69.11,
+   "newBlogs": 10,
+   "postTitle": "유튜브 음원추출 방법 y2mate, 음원다운로드 방법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471177529"
+  },
+  {
+   "kw": "워치9",
+   "search": 5520,
+   "publish": 32702,
+   "saturation": 592.43,
+   "newBlogs": 11,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "muse",
+   "search": 5260,
+   "publish": 6952,
+   "saturation": 132.17,
+   "newBlogs": 13,
+   "postTitle": "메타 뮤즈 한국 가입방법 VPN 없이, Muse 초대코드 RN8NZ4 10억 토큰 받기",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224485091991"
+  },
+  {
+   "kw": "fx",
+   "search": 5250,
+   "publish": 7040,
+   "saturation": 134.1,
+   "newBlogs": 13,
+   "postTitle": "카시오 공학용 계산기 추천, 솔브 속도 빠른 FX-570CW (FX-570EX 단종된 병행수입제품주의)",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224483194710"
+  },
+  {
+   "kw": "nia속도측정",
+   "search": 4950,
+   "publish": 287,
+   "saturation": 5.8,
+   "newBlogs": 8,
+   "postTitle": "인터넷 속도측정 fast 사이트, 핸드폰 KT SK 측정과 최저보장속도 정상수치",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484457687"
+  },
+  {
+   "kw": "네이버영수증리뷰쓰는법",
+   "search": 4900,
+   "publish": 3516,
+   "saturation": 71.76,
+   "newBlogs": 15,
+   "postTitle": "네이버 지도 영수증 리뷰 쓰기, 포인트 적립 방법 완전 가이드",
+   "postDate": "2026.10.29",
+   "postUrl": "https://blog.naver.com/beompercar/224457435098"
+  },
+  {
+   "kw": "노션템플릿",
+   "search": 4830,
+   "publish": 1747,
+   "saturation": 36.17,
+   "newBlogs": 12,
+   "postTitle": "가계부 캘린더 노션 하나로 끝! 무료 템플릿 사용법",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224478387057"
+  },
+  {
+   "kw": "gta5출시일",
+   "search": 4810,
+   "publish": 5280,
+   "saturation": 109.77,
+   "newBlogs": 13,
+   "postTitle": "GTA6 권장사양 PC 출시일, 플스5 용량 가격과 프레임",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484544908"
+  },
+  {
+   "kw": "이모티콘샵",
+   "search": 4790,
+   "publish": 1048,
+   "saturation": 21.88,
+   "newBlogs": 12,
+   "postTitle": "카카오톡 이모티콘샵 할인 안됨 해결, 쿠폰 플러스 pc 싸게 사는법",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "조지루시가열식가습기",
+   "search": 4660,
+   "publish": 2725,
+   "saturation": 58.48,
+   "newBlogs": 13,
+   "postTitle": "조지루시 가습기 가열식 가습기 추천, 모델별 비교와 세척방법",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224485085261"
+  },
+  {
+   "kw": "gpt킬러",
+   "search": 4360,
+   "publish": 550,
+   "saturation": 12.61,
+   "newBlogs": 7,
+   "postTitle": "ai 판독기 무료 사이트, 안 걸리는 법과 사진 검사는?",
+   "postDate": "2026.11.22",
+   "postUrl": "https://blog.naver.com/beompercar/224487085845"
+  },
+  {
+   "kw": "한글서명넣기",
+   "search": 4190,
+   "publish": 1445,
+   "saturation": 34.49,
+   "newBlogs": 9,
+   "postTitle": "한글 서명파일 만드는 법｜투명 PNG 저장부터 HWP 서명 넣기까지",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224453171396"
+  },
+  {
+   "kw": "캐드뷰어",
+   "search": 4040,
+   "publish": 265,
+   "saturation": 6.56,
+   "newBlogs": 7,
+   "postTitle": "캐디안 프로 가격 부담된다면? 체험판 뷰어 활용법",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224471896655"
+  },
+  {
+   "kw": "GPTZero",
+   "search": 4010,
+   "publish": 82,
+   "saturation": 2.04,
+   "newBlogs": 10,
+   "postTitle": "ai 판독기 무료 사이트, 자소서 안 걸리는 법과 이미지 사진 검사 원리",
+   "postDate": "2026.11.22",
+   "postUrl": "https://blog.naver.com/beompercar/224487085845"
+  },
+  {
+   "kw": "크리스마스이미지",
+   "search": 3920,
+   "publish": 34603,
+   "saturation": 882.73,
+   "newBlogs": 21,
+   "postTitle": "크리스마스 배경화면 무료 사이트, 아이폰 갤럭시 추천 모음",
+   "postDate": "2026.10.31",
+   "postUrl": "https://blog.naver.com/beompercar/224462030965"
+  },
+  {
+   "kw": "유튜브노래다운받기",
+   "search": 3900,
+   "publish": 1646,
+   "saturation": 42.21,
+   "newBlogs": 7,
+   "postTitle": "유튜브 음원추출 방법 y2mate, 음원다운로드 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224471177529"
+  },
+  {
+   "kw": "바탕화면달력",
+   "search": 3770,
+   "publish": 8490,
+   "saturation": 225.2,
+   "newBlogs": 12,
+   "postTitle": "윈도우 바탕화면 달력, 위젯 설치와 일정 표시 방법",
+   "postDate": "2026.11.02",
+   "postUrl": "https://blog.naver.com/beompercar/224461997095"
+  },
+  {
+   "kw": "네이버지도등록",
+   "search": 3500,
+   "publish": 35318,
+   "saturation": 1009.09,
+   "newBlogs": 9,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청 완전 가이드",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "무료사진편집어플",
+   "search": 3350,
+   "publish": 610,
+   "saturation": 18.21,
+   "newBlogs": 2,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "한컴타자연습다운로드",
+   "search": 3280,
+   "publish": 124,
+   "saturation": 3.78,
+   "newBlogs": 10,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "세이버",
+   "search": 3260,
+   "publish": 4098,
+   "saturation": 125.71,
+   "newBlogs": 9,
+   "postTitle": "스토리세이버 인스타 링크 바로가기, 사이트 이용 완전 가이드",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224475677043"
+  },
+  {
+   "kw": "카카오페이지퀴즈",
+   "search": 3230,
+   "publish": 2651,
+   "saturation": 82.07,
+   "newBlogs": 19,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  },
+  {
+   "kw": "네이버리뷰수정",
+   "search": 3200,
+   "publish": 10177,
+   "saturation": 318.03,
+   "newBlogs": 16,
+   "postTitle": "네이버 지도 영수증 리뷰 쓰기, 포인트 적립 방법 완전 가이드",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457435098"
+  },
+  {
+   "kw": "pptai",
+   "search": 3160,
+   "publish": 7443,
+   "saturation": 235.54,
+   "newBlogs": 17,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "스케치업무료",
+   "search": 3120,
+   "publish": 1124,
+   "saturation": 36.03,
+   "newBlogs": 6,
+   "postTitle": "스케치업뷰어 무료 사용법, SKP 파일 설치 없이 열기",
+   "postDate": "2026.10.30",
+   "postUrl": "https://blog.naver.com/beompercar/224464097269"
+  },
+  {
+   "kw": "한글타자",
+   "search": 3120,
+   "publish": 1615,
+   "saturation": 51.76,
+   "newBlogs": 9,
+   "postTitle": "한컴 타자연습 무료 사이트, 다운로드 설치 없이 영어 한글 타자연습 방법",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "애플워치연결안됨",
+   "search": 3090,
+   "publish": 4393,
+   "saturation": 142.17,
+   "newBlogs": 10,
+   "postTitle": "애플워치 페어링 재설정, 해제 후 다시 연결하는 법",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457235896"
+  },
+  {
+   "kw": "네이버업체등록",
+   "search": 3090,
+   "publish": 27876,
+   "saturation": 902.14,
+   "newBlogs": 8,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청과 리뷰 고객센터",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "타자연습사이트",
+   "search": 3070,
+   "publish": 406,
+   "saturation": 13.22,
+   "newBlogs": 7,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "카카오페이퀴즈11월11일",
+   "search": 3060,
+   "publish": 4084,
+   "saturation": 133.46,
+   "newBlogs": 9,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  },
+  {
+   "kw": "구글드라이브가격",
+   "search": 2870,
+   "publish": 3516,
+   "saturation": 122.51,
+   "newBlogs": 7,
+   "postTitle": "구글드라이브 데스크탑 동기화 설정, 용량 부족 해결법",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481313518"
+  },
+  {
+   "kw": "무료영상편집",
+   "search": 2720,
+   "publish": 18836,
+   "saturation": 692.5,
+   "newBlogs": 11,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "어플",
+   "search": 2620,
+   "publish": 76684,
+   "saturation": 2926.87,
+   "newBlogs": 20,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "데이터속도측정",
+   "search": 2610,
+   "publish": 24036,
+   "saturation": 920.92,
+   "newBlogs": 11,
+   "postTitle": "인터넷 속도측정 fast 사이트, 핸드폰 KT SK 측정과 최저보장속도 정상수치",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484457687"
+  },
+  {
+   "kw": "pip",
+   "search": 2600,
+   "publish": 2488,
+   "saturation": 95.69,
+   "newBlogs": 8,
+   "postTitle": "브레이브브라우저 pip 설정 방법, 화면꺼도 유튜브 재생과 다운로드 다크모드",
+   "postDate": "2026.11.21",
+   "postUrl": "https://blog.naver.com/beompercar/224485800761"
+  },
+  {
+   "kw": "음성파일텍스트변환",
+   "search": 2590,
+   "publish": 2004,
+   "saturation": 77.37,
+   "newBlogs": 16,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "aippt제작",
+   "search": 2580,
+   "publish": 3617,
+   "saturation": 140.19,
+   "newBlogs": 12,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "글자수확인",
+   "search": 2540,
+   "publish": 198109,
+   "saturation": 7799.57,
+   "newBlogs": 10,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "네이버사업자플레이스",
+   "search": 2540,
+   "publish": 11068,
+   "saturation": 435.75,
+   "newBlogs": 10,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청 완전 가이드",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "payco",
+   "search": 2520,
+   "publish": 1825,
+   "saturation": 72.42,
+   "newBlogs": 5,
+   "postTitle": "페이코 포인트 출금 방법 총정리, 계좌 송금부터 수수료·출금 제한까지",
+   "postDate": "2026.10.31",
+   "postUrl": "https://blog.naver.com/beompercar/224463942913"
+  },
+  {
+   "kw": "네이버페이관리자센터",
+   "search": 2460,
+   "publish": 4222,
+   "saturation": 171.63,
+   "newBlogs": 8,
+   "postTitle": "네이버페이 고객확인제도 재이행, 안내 메일 받았다면 기한과 등록 방법은?",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224470192680"
+  },
+  {
+   "kw": "네이버플레이스사업자",
+   "search": 2430,
+   "publish": 12219,
+   "saturation": 502.84,
+   "newBlogs": 7,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청과 리뷰 고객센터",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "gta6플스",
+   "search": 2410,
+   "publish": 1572,
+   "saturation": 65.23,
+   "newBlogs": 12,
+   "postTitle": "GTA6 권장사양, PC 출시일 전 플스5 용량과 프레임은?",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484544908"
+  },
+  {
+   "kw": "한글파일서명넣기",
+   "search": 2360,
+   "publish": 867,
+   "saturation": 36.74,
+   "newBlogs": 8,
+   "postTitle": "한글 서명파일 만드는 법｜투명 PNG 저장부터 HWP 서명 넣기까지",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224453171396"
+  },
+  {
+   "kw": "PPT제작",
+   "search": 2330,
+   "publish": 7855,
+   "saturation": 337.12,
+   "newBlogs": 14,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "독거미키보드한영전환",
+   "search": 2320,
+   "publish": 69,
+   "saturation": 2.97,
+   "newBlogs": 8,
+   "postTitle": "독거미 키보드-AULA F87 PRO 회목축 후기",
+   "postDate": "2026.10.18",
+   "postUrl": "https://blog.naver.com/beompercar/224445954710"
+  },
+  {
+   "kw": "vllopc버전",
+   "search": 2320,
+   "publish": 30,
+   "saturation": 1.29,
+   "newBlogs": 2,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "ms오피스365무료",
+   "search": 2270,
+   "publish": 427,
+   "saturation": 18.81,
+   "newBlogs": 8,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "글자",
+   "search": 2240,
+   "publish": 295664,
+   "saturation": 13199.29,
+   "newBlogs": 14,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "갤럭시뜻",
+   "search": 2240,
+   "publish": 17140,
+   "saturation": 765.18,
+   "newBlogs": 13,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "겨울이미지",
+   "search": 2200,
+   "publish": 122077,
+   "saturation": 5548.95,
+   "newBlogs": 14,
+   "postTitle": "크리스마스 배경화면 무료 사이트, 아이폰 갤럭시 추천 모음",
+   "postDate": "2026.11.01",
+   "postUrl": "https://blog.naver.com/beompercar/224462030965"
+  },
+  {
+   "kw": "aippt",
+   "search": 2160,
+   "publish": 7260,
+   "saturation": 336.11,
+   "newBlogs": 20,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "삼성갤럭시핏4",
+   "search": 2130,
+   "publish": 1578,
+   "saturation": 74.08,
+   "newBlogs": 15,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "속도",
+   "search": 2100,
+   "publish": 1536629,
+   "saturation": 73172.81,
+   "newBlogs": 16,
+   "postTitle": "인터넷 속도측정 fast 사이트, 핸드폰 측정과 정상수치 기준은?",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484457687"
+  },
+  {
+   "kw": "공학계산기",
+   "search": 2080,
+   "publish": 9690,
+   "saturation": 465.87,
+   "newBlogs": 11,
+   "postTitle": "카시오 공학용 계산기 추천, 솔브 속도 빠른 FX-570CW (FX-570EX 단종된 병행수입제품주의)",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224483194710"
+  },
+  {
+   "kw": "동기화",
+   "search": 2010,
+   "publish": 130452,
+   "saturation": 6490.15,
+   "newBlogs": 17,
+   "postTitle": "구글드라이브 데스크탑 다운로드 동기화 설정, 용량 부족 해결법",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224481313518"
+  },
+  {
+   "kw": "노션캘린더",
+   "search": 1980,
+   "publish": 1054,
+   "saturation": 53.23,
+   "newBlogs": 9,
+   "postTitle": "가계부 캘린더 노션 하나로 끝! 무료 템플릿 사용법",
+   "postDate": "2026.11.15",
+   "postUrl": "https://blog.naver.com/beompercar/224478387057"
+  },
+  {
+   "kw": "스타벅스할인",
+   "search": 1960,
+   "publish": 22099,
+   "saturation": 1127.5,
+   "newBlogs": 16,
+   "postTitle": "스타벅스 Dear20 할인받는 법, 20대라면 최대 40% 할인 놓치지 마세요",
+   "postDate": "2026.10.30",
+   "postUrl": "https://blog.naver.com/beompercar/224465563061"
+  },
+  {
+   "kw": "플스5출시일",
+   "search": 1960,
+   "publish": 1497,
+   "saturation": 76.38,
+   "newBlogs": 6,
+   "postTitle": "GTA6 권장사양 PC 출시일, 플스5 용량 가격과 프레임",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224484544908"
+  },
+  {
+   "kw": "아이폰사진복구",
+   "search": 1930,
+   "publish": 5900,
+   "saturation": 305.7,
+   "newBlogs": 7,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "체크이모티콘",
+   "search": 1910,
+   "publish": 1880,
+   "saturation": 98.43,
+   "newBlogs": 4,
+   "postTitle": "카카오톡이모티콘샵 할인 안됨 해결, 카카오톡 이모티콘 싸게 사는 법",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "카카오생일숨기기",
+   "search": 1900,
+   "publish": 597,
+   "saturation": 31.42,
+   "newBlogs": 13,
+   "postTitle": "카톡 생일 캘린더 보는법, 내 생일 설정과 숨기기까지",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224469838410"
+  },
+  {
+   "kw": "유튜브뮤직다운로드",
+   "search": 1890,
+   "publish": 1119,
+   "saturation": 59.21,
+   "newBlogs": 11,
+   "postTitle": "유튜브 음원추출 방법｜내 영상 MP3 변환과 뮤직 오프라인 저장 차이",
+   "postDate": "2026.10.23",
+   "postUrl": "https://blog.naver.com/beompercar/224450292197"
+  },
+  {
+   "kw": "애플워치알림안옴",
+   "search": 1870,
+   "publish": 2954,
+   "saturation": 157.97,
+   "newBlogs": 12,
+   "postTitle": "카톡 알림 안옴 오류 고민 끝! 아이폰 갤럭시 애플 워치 설정법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224471962669"
+  },
+  {
+   "kw": "편집",
+   "search": 1790,
+   "publish": 301985,
+   "saturation": 16870.67,
+   "newBlogs": 13,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "ai사이트",
+   "search": 1780,
+   "publish": 94275,
+   "saturation": 5296.35,
+   "newBlogs": 16,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "gta5가격",
+   "search": 1780,
+   "publish": 3622,
+   "saturation": 203.48,
+   "newBlogs": 13,
+   "postTitle": "GTA6 권장사양 PC 출시일, 플스5 용량 가격과 프레임",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484544908"
+  },
+  {
+   "kw": "한글자판연습",
+   "search": 1770,
+   "publish": 249,
+   "saturation": 14.07,
+   "newBlogs": 7,
+   "postTitle": "한컴 타자연습 무료 사이트, 다운로드 설치 없이 영어 한글 타자연습 방법",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "한국어번역기",
+   "search": 1740,
+   "publish": 18150,
+   "saturation": 1043.1,
+   "newBlogs": 8,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "네이버내가쓴리뷰보기",
+   "search": 1710,
+   "publish": 65552,
+   "saturation": 3833.45,
+   "newBlogs": 10,
+   "postTitle": "네이버 지도 영수증 리뷰 쓰기, 포인트 적립 방법 완전 가이드",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224457435098"
+  },
+  {
+   "kw": "스포티파이프리미엄",
+   "search": 1710,
+   "publish": 1361,
+   "saturation": 79.59,
+   "newBlogs": 7,
+   "postTitle": "스포티파이 요금제, 무료와 프리미엄 베이직 차이는?",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "중국말번역기",
+   "search": 1700,
+   "publish": 6672,
+   "saturation": 392.47,
+   "newBlogs": 5,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "닌텐도스위치2oled",
+   "search": 1690,
+   "publish": 879,
+   "saturation": 52.01,
+   "newBlogs": 9,
+   "postTitle": "닌텐도 스위치2 라이트 OLED 루머, 지금 사도 될까?",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224468761828"
+  },
+  {
+   "kw": "이모티콘플러스할인",
+   "search": 1690,
+   "publish": 385,
+   "saturation": 22.78,
+   "newBlogs": 11,
+   "postTitle": "카카오톡 이모티콘샵 할인 안됨 해결, 쿠폰 플러스 pc 싸게 사는법",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "ppt사이트",
+   "search": 1670,
+   "publish": 2243,
+   "saturation": 134.31,
+   "newBlogs": 6,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "아이폰싸게사는법",
+   "search": 1650,
+   "publish": 7205,
+   "saturation": 436.67,
+   "newBlogs": 9,
+   "postTitle": "아이폰 싸게 사는 법, 피클플러스에서 아이폰 공동구매",
+   "postDate": "2026.10.30",
+   "postUrl": "https://blog.naver.com/beompercar/224462880199"
+  },
+  {
+   "kw": "윈도우바탕화면달력",
+   "search": 1650,
+   "publish": 232,
+   "saturation": 14.06,
+   "newBlogs": 11,
+   "postTitle": "윈도우 바탕화면 달력, 위젯 설치와 일정 표시 방법",
+   "postDate": "2026.11.02",
+   "postUrl": "https://blog.naver.com/beompercar/224461997095"
+  },
+  {
+   "kw": "고객",
+   "search": 1610,
+   "publish": 1695158,
+   "saturation": 105289.32,
+   "newBlogs": 14,
+   "postTitle": "스카이라이프 고객센터 전화번호 상담원 연결, 해지와 티비 안나옴 리모컨 해결",
+   "postDate": "2026.11.21",
+   "postUrl": "https://blog.naver.com/beompercar/224485401868"
+  },
+  {
+   "kw": "정답",
+   "search": 1600,
+   "publish": 566639,
+   "saturation": 35414.94,
+   "newBlogs": 10,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  },
+  {
+   "kw": "번역비",
+   "search": 1590,
+   "publish": 41206,
+   "saturation": 2591.57,
+   "newBlogs": 12,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "네이버예약취소방법",
+   "search": 1590,
+   "publish": 23811,
+   "saturation": 1497.55,
+   "newBlogs": 2,
+   "postTitle": "네이버 메일 예약발송 방법, 예약 확인과 취소는 어디서?",
+   "postDate": "2026.10.30",
+   "postUrl": "https://blog.naver.com/beompercar/224457291675"
+  },
+  {
+   "kw": "네이버내가쓴리뷰",
+   "search": 1570,
+   "publish": 66365,
+   "saturation": 4227.07,
+   "newBlogs": 11,
+   "postTitle": "네이버 지도 영수증 리뷰 쓰기, 포인트 적립 방법 완전 가이드",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457435098"
+  },
+  {
+   "kw": "스포티파이3개월무료",
+   "search": 1540,
+   "publish": 443,
+   "saturation": 28.77,
+   "newBlogs": 8,
+   "postTitle": "스포티파이 요금제, 무료와 프리미엄 베이직 차이는?",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "ms오피스정품키",
+   "search": 1530,
+   "publish": 368,
+   "saturation": 24.05,
+   "newBlogs": 7,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "카톡채팅방숨기기",
+   "search": 1510,
+   "publish": 831,
+   "saturation": 55.03,
+   "newBlogs": 8,
+   "postTitle": "카톡 조용한 채팅방 설정, 숨김과 보관 해제 방법",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457437606"
+  },
+  {
+   "kw": "카카오페이체크카드",
+   "search": 1510,
+   "publish": 13437,
+   "saturation": 889.87,
+   "newBlogs": 13,
+   "postTitle": "카카오뱅크 애플페이 드디어 된다, 체크카드 등록 방법과 사용처",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224479254339"
+  },
+  {
+   "kw": "네이버qr로그인",
+   "search": 1500,
+   "publish": 4061,
+   "saturation": 270.73,
+   "newBlogs": 9,
+   "postTitle": "네이버폼 만들기 결과 공유 방법, QR 코드 활용법 한눈에 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224475839867"
+  },
+  {
+   "kw": "갤럭시핏4출시일",
+   "search": 1490,
+   "publish": 1090,
+   "saturation": 73.15,
+   "newBlogs": 15,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "퀵쉐어사용법",
+   "search": 1480,
+   "publish": 584,
+   "saturation": 39.46,
+   "newBlogs": 12,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "바이러스검사",
+   "search": 1450,
+   "publish": 31679,
+   "saturation": 2184.76,
+   "newBlogs": 11,
+   "postTitle": "멀웨어제로 다운로드 사용법, 컴퓨터 느려짐 바이러스 검사와 빨간화면",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224476613225"
+  },
+  {
+   "kw": "갤럭시워치9출시일",
+   "search": 1440,
+   "publish": 2709,
+   "saturation": 188.13,
+   "newBlogs": 16,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "노스바유",
+   "search": 1430,
+   "publish": 329,
+   "saturation": 23.01,
+   "newBlogs": 14,
+   "postTitle": "노스바유 싱글 모니터암 추천, 가성비 모니터 거치대 간편 설치 후기",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224474852737"
+  },
+  {
+   "kw": "카톡숨김채팅",
+   "search": 1390,
+   "publish": 1301,
+   "saturation": 93.6,
+   "newBlogs": 11,
+   "postTitle": "카톡 조용한 채팅방 설정, 숨김과 보관 해제 방법",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224457437606"
+  },
+  {
+   "kw": "디즈니할인",
+   "search": 1390,
+   "publish": 13207,
+   "saturation": 950.14,
+   "newBlogs": 18,
+   "postTitle": "디즈니플러스 할인, 프리미엄 매달 4,760원 싸게 보는 법",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224479784472"
+  },
+  {
+   "kw": "네이버녹음텍스트변환",
+   "search": 1390,
+   "publish": 543,
+   "saturation": 39.06,
+   "newBlogs": 16,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "노스바유모니터암",
+   "search": 1320,
+   "publish": 229,
+   "saturation": 17.35,
+   "newBlogs": 18,
+   "postTitle": "노스바유 싱글 높이조절 모니터암 추천, 가성비 27인치 모니터암 거치대 간편 설치 후기",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224474852737"
+  },
+  {
+   "kw": "아이폰삭제사진복구",
+   "search": 1320,
+   "publish": 3939,
+   "saturation": 298.41,
+   "newBlogs": 8,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "컴퓨터바이러스검사",
+   "search": 1310,
+   "publish": 1415,
+   "saturation": 108.02,
+   "newBlogs": 10,
+   "postTitle": "컴퓨터 느려졌다면 멀웨어제로 바이러스 검사 및 다운로드 사용법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224476613225"
+  },
+  {
+   "kw": "개인통관번호재발급",
+   "search": 1300,
+   "publish": 1239,
+   "saturation": 95.31,
+   "newBlogs": 12,
+   "postTitle": "내 개인통관번호 조회 방법, 발급 재발급 신청과 도용 주소 변경",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "아이폰티머니인식",
+   "search": 1290,
+   "publish": 491,
+   "saturation": 38.06,
+   "newBlogs": 10,
+   "postTitle": "아이폰 교통카드 사용법｜애플페이 티머니 등록·충전과 K-패스 정리",
+   "postDate": "2026.10.24",
+   "postUrl": "https://blog.naver.com/beompercar/224450712102"
+  },
+  {
+   "kw": "음악편집어플",
+   "search": 1290,
+   "publish": 319,
+   "saturation": 24.73,
+   "newBlogs": 6,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "한글서명넣기투명",
+   "search": 1250,
+   "publish": 160,
+   "saturation": 12.8,
+   "newBlogs": 8,
+   "postTitle": "한글 서명파일 만드는 법｜투명 PNG 저장부터 HWP 서명 넣기까지",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224453171396"
+  },
+  {
+   "kw": "연습",
+   "search": 1250,
+   "publish": 710376,
+   "saturation": 56830.08,
+   "newBlogs": 9,
+   "postTitle": "한컴 타자연습 무료 사이트, 다운로드 설치 없이 영어 한글 타자연습 방법",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "아이폰에서갤럭시사진",
+   "search": 1250,
+   "publish": 27342,
+   "saturation": 2187.36,
+   "newBlogs": 11,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "춘천안경점",
+   "search": 1240,
+   "publish": 703,
+   "saturation": 56.69,
+   "newBlogs": 11,
+   "postTitle": "춘천 안경점 루미의 아이톡, 정밀 시력검사 받고 안경 맞춘 후기",
+   "postDate": "2026.11.24",
+   "postUrl": "https://blog.naver.com/beompercar/224489219984"
+  },
+  {
+   "kw": "한글파일에서명넣기",
+   "search": 1220,
+   "publish": 848,
+   "saturation": 69.51,
+   "newBlogs": 8,
+   "postTitle": "한글 서명파일 만드는 법｜투명 PNG 저장부터 HWP 서명 넣기까지",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224453171396"
+  },
+  {
+   "kw": "음성번역기",
+   "search": 1210,
+   "publish": 6223,
+   "saturation": 514.3,
+   "newBlogs": 7,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "한글번역기",
+   "search": 1210,
+   "publish": 4487,
+   "saturation": 370.83,
+   "newBlogs": 6,
+   "postTitle": "딥엘 번역기 무료 사용법, 파파고 차이와 가격 환불 확장프로그램",
+   "postDate": "2026.11.21",
+   "postUrl": "https://blog.naver.com/beompercar/224486365848"
+  },
+  {
+   "kw": "검색기록",
+   "search": 1190,
+   "publish": 439263,
+   "saturation": 36912.86,
+   "newBlogs": 13,
+   "postTitle": "구글 검색기록 삭제, 자동저장 끄기와 크롬 기록 차이",
+   "postDate": "2026.10.31",
+   "postUrl": "https://blog.naver.com/beompercar/224461120123"
+  },
+  {
+   "kw": "카카오톡친구생일확인",
+   "search": 1190,
+   "publish": 3563,
+   "saturation": 299.41,
+   "newBlogs": 8,
+   "postTitle": "카톡 생일 캘린더 보는법, 내 생일 설정과 숨기기까지",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224469838410"
+  },
+  {
+   "kw": "갤럭시워치가격",
+   "search": 1190,
+   "publish": 11132,
+   "saturation": 935.46,
+   "newBlogs": 15,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "카톡생일알림끄기",
+   "search": 1180,
+   "publish": 558,
+   "saturation": 47.29,
+   "newBlogs": 11,
+   "postTitle": "카톡 생일 캘린더 보는법, 내 생일 설정과 숨기기까지",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224469838410"
+  },
+  {
+   "kw": "무료ppt",
+   "search": 1130,
+   "publish": 4829,
+   "saturation": 427.35,
+   "newBlogs": 16,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "카카오톡이모티콘플러스가격",
+   "search": 1100,
+   "publish": 268,
+   "saturation": 24.36,
+   "newBlogs": 7,
+   "postTitle": "카카오톡이모티콘샵 할인 안됨 해결, 카카오톡 이모티콘 싸게 사는 법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "윈도우11정품인증cmd",
+   "search": 1080,
+   "publish": 91,
+   "saturation": 8.43,
+   "newBlogs": 6,
+   "postTitle": "윈도우11 정품인증 워터마크 제거, CMD 명령어와 오류 해결",
+   "postDate": "2026.10.28",
+   "postUrl": "https://blog.naver.com/beompercar/224461665787"
+  },
+  {
+   "kw": "유플투쁠10월",
+   "search": 1070,
+   "publish": 844,
+   "saturation": 78.88,
+   "newBlogs": null,
+   "postTitle": "유플투쁠 쿠폰 받는 법｜U+one 사용법과 10월 남은 혜택",
+   "postDate": "2026.10.23",
+   "postUrl": "https://blog.naver.com/beompercar/224451629237"
+  },
+  {
+   "kw": "에어팟5세대출시일",
+   "search": 1020,
+   "publish": 685,
+   "saturation": 67.16,
+   "newBlogs": 6,
+   "postTitle": "에어팟 5세대 출시일·가격 정리,4세대보다 좋아진 점은?",
+   "postDate": "2026.10.29",
+   "postUrl": "https://blog.naver.com/beompercar/224455956786"
+  },
+  {
+   "kw": "상품권할인",
+   "search": 1020,
+   "publish": 147837,
+   "saturation": 14493.82,
+   "newBlogs": 16,
+   "postTitle": "N페이 상품권 할인 방법, 네이버페이로 최대 50% 할인받고 사는법",
+   "postDate": "2026.11.17",
+   "postUrl": "https://blog.naver.com/beompercar/224479887305"
+  },
+  {
+   "kw": "인터넷속도확인",
+   "search": 1010,
+   "publish": 179833,
+   "saturation": 17805.25,
+   "newBlogs": 13,
+   "postTitle": "인터넷 속도측정 fast 사이트, 핸드폰 측정과 정상수치 기준은?",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484457687"
+  },
+  {
+   "kw": "파파고영어",
+   "search": 1000,
+   "publish": 1608,
+   "saturation": 160.8,
+   "newBlogs": 10,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "노션가계부",
+   "search": 990,
+   "publish": 438,
+   "saturation": 44.24,
+   "newBlogs": 6,
+   "postTitle": "가계부 캘린더 노션 하나로 끝! 무료 템플릿 사용법",
+   "postDate": "2026.11.15",
+   "postUrl": "https://blog.naver.com/beompercar/224478387057"
+  },
+  {
+   "kw": "aux블루투스",
+   "search": 980,
+   "publish": 1754,
+   "saturation": 178.98,
+   "newBlogs": 5,
+   "postTitle": "에디파이어 M60 내돈내산 후기, 블루투스 연결 방법",
+   "postDate": "2026.10.23",
+   "postUrl": "https://blog.naver.com/beompercar/224451026549"
+  },
+  {
+   "kw": "아이폰연락처삭제",
+   "search": 980,
+   "publish": 4874,
+   "saturation": 497.35,
+   "newBlogs": 12,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "체험판",
+   "search": 970,
+   "publish": 207147,
+   "saturation": 21355.36,
+   "newBlogs": 7,
+   "postTitle": "캐디안 프로 가격 부담된다면? 체험판 뷰어 활용법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471896655"
+  },
+  {
+   "kw": "아이폰초기화복구",
+   "search": 960,
+   "publish": 3684,
+   "saturation": 383.75,
+   "newBlogs": 14,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "브라우저설정",
+   "search": 950,
+   "publish": 37528,
+   "saturation": 3950.32,
+   "newBlogs": 13,
+   "postTitle": "브레이브브라우저 pip 설정 방법, 화면꺼도 유튜브 재생과 다운로드 다크모드",
+   "postDate": "2026.11.21",
+   "postUrl": "https://blog.naver.com/beompercar/224485800761"
+  },
+  {
+   "kw": "디즈니플러스구독할인",
+   "search": 940,
+   "publish": 3189,
+   "saturation": 339.26,
+   "newBlogs": 15,
+   "postTitle": "디즈니플러스 할인, 프리미엄 매달 4,760원 싸게 보는 법",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224479784472"
+  },
+  {
+   "kw": "한글에서명넣기",
+   "search": 930,
+   "publish": 1402,
+   "saturation": 150.75,
+   "newBlogs": 8,
+   "postTitle": "한글 서명파일 만드는 법｜투명 PNG 저장부터 HWP 서명 넣기까지",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224453171396"
+  },
+  {
+   "kw": "네이버리뷰쓰는법",
+   "search": 900,
+   "publish": 74342,
+   "saturation": 8260.22,
+   "newBlogs": 20,
+   "postTitle": "네이버 지도 영수증 리뷰 쓰기, 포인트 적립 방법 완전 가이드",
+   "postDate": "2026.10.27",
+   "postUrl": "https://blog.naver.com/beompercar/224457435098"
+  },
+  {
+   "kw": "아이패드7세대출시일",
+   "search": 870,
+   "publish": 1163,
+   "saturation": 133.68,
+   "newBlogs": 4,
+   "postTitle": "아이패드 미니 8세대 출시,사전예약은 언제일까?",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224456537072"
+  },
+  {
+   "kw": "인터넷속도측정기",
+   "search": 860,
+   "publish": 11070,
+   "saturation": 1287.21,
+   "newBlogs": 12,
+   "postTitle": "인터넷 속도측정 fast 사이트, 핸드폰 KT SK 측정과 최저보장속도 정상수치",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484457687"
+  },
+  {
+   "kw": "언어번역기",
+   "search": 860,
+   "publish": 12345,
+   "saturation": 1435.47,
+   "newBlogs": 14,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "수노사용법",
+   "search": 860,
+   "publish": 2357,
+   "saturation": 274.07,
+   "newBlogs": 19,
+   "postTitle": "수노 AI 무료 사용법, 요금제와 유튜브 저작권 수익화",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224479171348"
+  },
+  {
+   "kw": "스마트멀티탭",
+   "search": 850,
+   "publish": 6940,
+   "saturation": 816.47,
+   "newBlogs": 9,
+   "postTitle": "스마트플러그 전기세 절약될까, 헤이홈 멀티탭 예약 활용법",
+   "postDate": "2026.10.31",
+   "postUrl": "https://blog.naver.com/beompercar/224461504092"
+  },
+  {
+   "kw": "jonr",
+   "search": 830,
+   "publish": 109,
+   "saturation": 13.13,
+   "newBlogs": 6,
+   "postTitle": "JONR P20 Pro 로봇청소기 내돈내산 후기, 가성비는 어떨까?",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224469569715"
+  },
+  {
+   "kw": "번역앱",
+   "search": 830,
+   "publish": 23693,
+   "saturation": 2854.58,
+   "newBlogs": 15,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "오토캐드뷰어무료",
+   "search": 830,
+   "publish": 183,
+   "saturation": 22.05,
+   "newBlogs": 5,
+   "postTitle": "캐디안 프로 가격 부담된다면? 체험판 뷰어 활용법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471896655"
+  },
+  {
+   "kw": "번역기영어로",
+   "search": 820,
+   "publish": 14554,
+   "saturation": 1774.88,
+   "newBlogs": 8,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "카톡생일확인",
+   "search": 810,
+   "publish": 5034,
+   "saturation": 621.48,
+   "newBlogs": 10,
+   "postTitle": "카톡 생일 캘린더 보는법, 내 생일 설정과 숨기기까지",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224469838410"
+  },
+  {
+   "kw": "가계부영어로",
+   "search": 810,
+   "publish": 2359,
+   "saturation": 291.23,
+   "newBlogs": 5,
+   "postTitle": "가계부 캘린더 노션 하나로 끝! 무료 템플릿 사용법",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224478387057"
+  },
+  {
+   "kw": "cutout",
+   "search": 810,
+   "publish": 113,
+   "saturation": 13.95,
+   "newBlogs": 8,
+   "postTitle": "인스타 디엠 스티커 추가하는 방법, 스티커 만들기까지",
+   "postDate": "2026.11.05",
+   "postUrl": "https://blog.naver.com/beompercar/224468086420"
+  },
+  {
+   "kw": "아이폰갤럭시퀵쉐어",
+   "search": 800,
+   "publish": 369,
+   "saturation": 46.13,
+   "newBlogs": 10,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "번역파파고",
+   "search": 790,
+   "publish": 2945,
+   "saturation": 372.78,
+   "newBlogs": 13,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "jonr청소기",
+   "search": 770,
+   "publish": 97,
+   "saturation": 12.6,
+   "newBlogs": 6,
+   "postTitle": "JONR P20 Pro 로봇청소기 내돈내산 후기, 가성비는 어떨까?",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224469569715"
+  },
+  {
+   "kw": "이름번역기",
+   "search": 770,
+   "publish": 17789,
+   "saturation": 2310.26,
+   "newBlogs": 7,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "오타검사",
+   "search": 760,
+   "publish": 1803,
+   "saturation": 237.24,
+   "newBlogs": 6,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "gta5용량",
+   "search": 750,
+   "publish": 1962,
+   "saturation": 261.6,
+   "newBlogs": 14,
+   "postTitle": "GTA6 권장사양 PC 출시일, 플스5 용량 가격과 프레임",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224484544908"
+  },
+  {
+   "kw": "컴퓨터바탕화면달력",
+   "search": 730,
+   "publish": 801,
+   "saturation": 109.73,
+   "newBlogs": 10,
+   "postTitle": "윈도우 바탕화면 달력, 위젯 설치와 일정 표시 방법",
+   "postDate": "2026.11.02",
+   "postUrl": "https://blog.naver.com/beompercar/224461997095"
+  },
+  {
+   "kw": "에이아이검사기",
+   "search": 730,
+   "publish": 227,
+   "saturation": 31.1,
+   "newBlogs": 6,
+   "postTitle": "ai 판독기 무료 사이트, 자소서 안 걸리는 법과 이미지 사진 검사 원리",
+   "postDate": "2026.11.22",
+   "postUrl": "https://blog.naver.com/beompercar/224487085845"
+  },
+  {
+   "kw": "퀵쉐어아이폰",
+   "search": 730,
+   "publish": 385,
+   "saturation": 52.74,
+   "newBlogs": 9,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "클로바노트사용법",
+   "search": 730,
+   "publish": 690,
+   "saturation": 94.52,
+   "newBlogs": 14,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "애플워치재연결",
+   "search": 720,
+   "publish": 107,
+   "saturation": 14.86,
+   "newBlogs": 6,
+   "postTitle": "애플워치 페어링 재설정, 해제 후 다시 연결하는 법",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457235896"
+  },
+  {
+   "kw": "카톡조용한채팅방숨김해제",
+   "search": 710,
+   "publish": 160,
+   "saturation": 22.54,
+   "newBlogs": 9,
+   "postTitle": "카톡 조용한 채팅방 설정, 숨김과 보관 해제 방법",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224457437606"
+  },
+  {
+   "kw": "구글영어번역기",
+   "search": 710,
+   "publish": 2366,
+   "saturation": 333.24,
+   "newBlogs": 7,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "유튜브뮤직오프라인저장",
+   "search": 710,
+   "publish": 1574,
+   "saturation": 221.69,
+   "newBlogs": 10,
+   "postTitle": "유튜브 음원추출 방법｜내 영상 MP3 변환과 뮤직 오프라인 저장 차이",
+   "postDate": "2026.10.22",
+   "postUrl": "https://blog.naver.com/beompercar/224450292197"
+  },
+  {
+   "kw": "스포티파이광고",
+   "search": 710,
+   "publish": 1906,
+   "saturation": 268.45,
+   "newBlogs": 5,
+   "postTitle": "스포티파이 요금제 무료 프리미엄 베이직 차이, 가격과 웹 해지 방법",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "카카오달력",
+   "search": 690,
+   "publish": 12576,
+   "saturation": 1822.61,
+   "newBlogs": 8,
+   "postTitle": "카톡 생일 캘린더 보는법, 내 생일 설정과 숨기기까지",
+   "postDate": "2026.11.03",
+   "postUrl": "https://blog.naver.com/beompercar/224469838410"
+  },
+  {
+   "kw": "갤럭시아이폰처럼",
+   "search": 690,
+   "publish": 65749,
+   "saturation": 9528.84,
+   "newBlogs": 16,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "아이폰갤럭시",
+   "search": 680,
+   "publish": 64561,
+   "saturation": 9494.26,
+   "newBlogs": 16,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "cadian",
+   "search": 680,
+   "publish": 95,
+   "saturation": 13.97,
+   "newBlogs": 10,
+   "postTitle": "캐디안 프로 가격 부담된다면? 체험판 뷰어 활용법",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224471896655"
+  },
+  {
+   "kw": "클로바노트시간추가",
+   "search": 680,
+   "publish": 381,
+   "saturation": 56.03,
+   "newBlogs": 11,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "갤럭시9",
+   "search": 670,
+   "publish": 35122,
+   "saturation": 5242.09,
+   "newBlogs": 18,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.15",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "갤럭시핏3가격",
+   "search": 670,
+   "publish": 2173,
+   "saturation": 324.33,
+   "newBlogs": 16,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "아이폰퀵쉐어",
+   "search": 660,
+   "publish": 382,
+   "saturation": 57.88,
+   "newBlogs": 9,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "음원다운",
+   "search": 660,
+   "publish": 2209,
+   "saturation": 334.7,
+   "newBlogs": 9,
+   "postTitle": "유튜브 음원추출 방법 y2mate, 음원다운로드 방법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471177529"
+  },
+  {
+   "kw": "오늘캐시워크정답",
+   "search": 660,
+   "publish": 3079,
+   "saturation": 466.52,
+   "newBlogs": 9,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  },
+  {
+   "kw": "맞춤검사기",
+   "search": 630,
+   "publish": 42228,
+   "saturation": 6702.86,
+   "newBlogs": 12,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "로봇청소기가성비",
+   "search": 620,
+   "publish": 5860,
+   "saturation": 945.16,
+   "newBlogs": 16,
+   "postTitle": "JONR P20 Pro 로봇청소기 내돈내산 후기, 가성비는 어떨까?",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224469569715"
+  },
+  {
+   "kw": "갤럭시아이폰",
+   "search": 620,
+   "publish": 64609,
+   "saturation": 10420.81,
+   "newBlogs": 15,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "한컴타자게임",
+   "search": 620,
+   "publish": 204,
+   "saturation": 32.9,
+   "newBlogs": 11,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "ppt무료",
+   "search": 620,
+   "publish": 4782,
+   "saturation": 771.29,
+   "newBlogs": 14,
+   "postTitle": "무료 PPT제작 AI사이트 추천, PPT 제작 AI핵심 활용법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224472799961"
+  },
+  {
+   "kw": "초보영상편집",
+   "search": 610,
+   "publish": 7090,
+   "saturation": 1162.3,
+   "newBlogs": 9,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "갤럭시워치알림안옴",
+   "search": 610,
+   "publish": 2562,
+   "saturation": 420.0,
+   "newBlogs": 8,
+   "postTitle": "카톡 알림 안옴 오류 고민 끝! 아이폰 갤럭시 애플 워치 설정법",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224471962669"
+  },
+  {
+   "kw": "카카오톡이모티콘가격",
+   "search": 600,
+   "publish": 662,
+   "saturation": 110.33,
+   "newBlogs": 8,
+   "postTitle": "카카오톡이모티콘샵 할인 안됨 해결, 카카오톡 이모티콘 싸게 사는 법",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "한글과컴퓨터타자연습",
+   "search": 600,
+   "publish": 340,
+   "saturation": 56.67,
+   "newBlogs": 8,
+   "postTitle": "한컴 타자연습 무료 사이트, 다운로드 설치 없이 영어 한글 타자연습 방법",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "플레이스등록",
+   "search": 590,
+   "publish": 35173,
+   "saturation": 5961.53,
+   "newBlogs": 14,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청 완전 가이드",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "갤럭시아이폰퀵쉐어",
+   "search": 590,
+   "publish": 373,
+   "saturation": 63.22,
+   "newBlogs": 10,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "카톡이모티콘플러스가격",
+   "search": 580,
+   "publish": 131,
+   "saturation": 22.59,
+   "newBlogs": 6,
+   "postTitle": "카카오톡이모티콘샵 할인 안됨 해결, 카카오톡 이모티콘 싸게 사는 법",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "플스4출시일",
+   "search": 580,
+   "publish": 871,
+   "saturation": 150.17,
+   "newBlogs": 4,
+   "postTitle": "GTA6 권장사양 PC 출시일, 플스5 용량 가격과 프레임",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484544908"
+  },
+  {
+   "kw": "ms오피스365다운로드",
+   "search": 570,
+   "publish": 240,
+   "saturation": 42.11,
+   "newBlogs": 6,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "갤럭시워치카톡",
+   "search": 560,
+   "publish": 1039,
+   "saturation": 185.54,
+   "newBlogs": 6,
+   "postTitle": "카톡 알림 안옴 오류 고민 끝! 아이폰 갤럭시 애플 워치 설정법",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224471962669"
+  },
+  {
+   "kw": "구글사진번역기",
+   "search": 560,
+   "publish": 4430,
+   "saturation": 791.07,
+   "newBlogs": 7,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "여유톡",
+   "search": 560,
+   "publish": 86830,
+   "saturation": 15505.36,
+   "newBlogs": 10,
+   "postTitle": "카카오톡 저장공간 용량 줄이는법, 캐시 삭제해도 사진은 괜찮을까?",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224469364746"
+  },
+  {
+   "kw": "인스타디엠보내는법",
+   "search": 550,
+   "publish": 759,
+   "saturation": 138.0,
+   "newBlogs": 7,
+   "postTitle": "인스타 디엠 스티커 추가하는 방법, 스티커 만들기까지",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224468086420"
+  },
+  {
+   "kw": "파일다운사이트",
+   "search": 540,
+   "publish": 5111,
+   "saturation": 946.48,
+   "newBlogs": 9,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "수노저작권",
+   "search": 540,
+   "publish": 2259,
+   "saturation": 418.33,
+   "newBlogs": 20,
+   "postTitle": "수노 AI 무료 사용법, 유튜브 저작권은?",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224479171348"
+  },
+  {
+   "kw": "아이폰전화번호삭제",
+   "search": 530,
+   "publish": 5624,
+   "saturation": 1061.13,
+   "newBlogs": 6,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "아이폰조용한채팅방",
+   "search": 520,
+   "publish": 531,
+   "saturation": 102.12,
+   "newBlogs": 11,
+   "postTitle": "카톡 알림 안옴 오류 고민 끝! 아이폰 갤럭시 애플 워치 설정법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224471962669"
+  },
+  {
+   "kw": "네이버리뷰업체",
+   "search": 510,
+   "publish": 25764,
+   "saturation": 5051.76,
+   "newBlogs": 10,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청과 리뷰 고객센터",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "카톡캘린더",
+   "search": 500,
+   "publish": 2184,
+   "saturation": 436.8,
+   "newBlogs": 8,
+   "postTitle": "카톡 생일 캘린더 보는법, 내 생일 설정과 숨기기까지",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224469838410"
+  },
+  {
+   "kw": "한컴타자구버전",
+   "search": 490,
+   "publish": 110,
+   "saturation": 22.45,
+   "newBlogs": 11,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "아이폰연락처사라짐",
+   "search": 490,
+   "publish": 2690,
+   "saturation": 548.98,
+   "newBlogs": 11,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "aidetector",
+   "search": 490,
+   "publish": 312,
+   "saturation": 63.67,
+   "newBlogs": 5,
+   "postTitle": "ai 판독기 무료 사이트, 자소서 안 걸리는 법과 이미지 사진 검사 원리",
+   "postDate": "2026.11.22",
+   "postUrl": "https://blog.naver.com/beompercar/224487085845"
+  },
+  {
+   "kw": "한글타자연습무료",
+   "search": 480,
+   "publish": 215,
+   "saturation": 44.79,
+   "newBlogs": 9,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "카카오톡이모티콘환불",
+   "search": 470,
+   "publish": 294,
+   "saturation": 62.55,
+   "newBlogs": 6,
+   "postTitle": "카카오톡이모티콘샵 할인 안됨 해결, 카카오톡 이모티콘 싸게 사는 법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "쿠팡입점방법",
+   "search": 460,
+   "publish": 2976,
+   "saturation": 646.96,
+   "newBlogs": 10,
+   "postTitle": "쿠팡이츠 사장님 포털 가입부터 정산까지, 입점 신청 방법 한눈에 요약",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224471495932"
+  },
+  {
+   "kw": "애플워치설정",
+   "search": 450,
+   "publish": 6237,
+   "saturation": 1386.0,
+   "newBlogs": 9,
+   "postTitle": "애플워치 페어링 재설정, 해제 후 다시 연결하는 법",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457235896"
+  },
+  {
+   "kw": "알리광군제기간",
+   "search": 440,
+   "publish": 1513,
+   "saturation": 343.86,
+   "newBlogs": 9,
+   "postTitle": "2026 알리 광군제 언제까지? 최대 80% 할인·쿠폰 혜택 총정리",
+   "postDate": "2026.10.31",
+   "postUrl": "https://blog.naver.com/beompercar/224464614599"
+  },
+  {
+   "kw": "휴대폰배경화면추천",
+   "search": 430,
+   "publish": 6791,
+   "saturation": 1579.3,
+   "newBlogs": 10,
+   "postTitle": "크리스마스 배경화면 무료 사이트, 아이폰 갤럭시 추천 모음",
+   "postDate": "2026.10.28",
+   "postUrl": "https://blog.naver.com/beompercar/224462030965"
+  },
+  {
+   "kw": "퀵쉐어끄기",
+   "search": 430,
+   "publish": 163,
+   "saturation": 37.91,
+   "newBlogs": 9,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "갤럭시10",
+   "search": 420,
+   "publish": 55292,
+   "saturation": 13164.76,
+   "newBlogs": 9,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "스포티파이무손실",
+   "search": 410,
+   "publish": 188,
+   "saturation": 45.85,
+   "newBlogs": 11,
+   "postTitle": "스포티파이 요금제, 무료와 프리미엄 베이직 차이는?",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "영상편집앱",
+   "search": 410,
+   "publish": 22482,
+   "saturation": 5483.41,
+   "newBlogs": 12,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "갤럭시워치카카오톡",
+   "search": 410,
+   "publish": 1447,
+   "saturation": 352.93,
+   "newBlogs": 5,
+   "postTitle": "카톡 알림 안옴 오류 고민 끝! 아이폰 갤럭시 애플 워치 설정법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224471962669"
+  },
+  {
+   "kw": "무료오피스프로그램",
+   "search": 410,
+   "publish": 3257,
+   "saturation": 794.39,
+   "newBlogs": 7,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "한글서명",
+   "search": 400,
+   "publish": 3492,
+   "saturation": 873.0,
+   "newBlogs": 10,
+   "postTitle": "한글 서명파일 만드는 법｜투명 PNG 저장부터 HWP 서명 넣기까지",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224453171396"
+  },
+  {
+   "kw": "nia인터넷속도측정",
+   "search": 400,
+   "publish": 194,
+   "saturation": 48.5,
+   "newBlogs": 9,
+   "postTitle": "인터넷 속도측정 fast 사이트, 핸드폰 측정과 정상수치 기준은?",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484457687"
+  },
+  {
+   "kw": "오피스인증",
+   "search": 400,
+   "publish": 7442,
+   "saturation": 1860.5,
+   "newBlogs": 5,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "네이버링크만들기",
+   "search": 390,
+   "publish": 70538,
+   "saturation": 18086.67,
+   "newBlogs": 10,
+   "postTitle": "네이버폼 만들기 결과 공유 방법, QR 코드 활용법 한눈에 요약",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224475839867"
+  },
+  {
+   "kw": "워치카톡알림",
+   "search": 380,
+   "publish": 1466,
+   "saturation": 385.79,
+   "newBlogs": 12,
+   "postTitle": "카톡 알림 안옴 오류 고민 끝! 아이폰 갤럭시 애플 워치 설정법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224471962669"
+  },
+  {
+   "kw": "구글번역앱",
+   "search": 380,
+   "publish": 8304,
+   "saturation": 2185.26,
+   "newBlogs": 14,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "악성코드제거",
+   "search": 360,
+   "publish": 2768,
+   "saturation": 768.89,
+   "newBlogs": 9,
+   "postTitle": "컴퓨터 느려졌다면 멀웨어제로 바이러스 검사 및 다운로드 사용법",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476613225"
+  },
+  {
+   "kw": "아이폰에서갤럭시사진보내기",
+   "search": 360,
+   "publish": 6551,
+   "saturation": 1819.72,
+   "newBlogs": 11,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "공학용계산기추천",
+   "search": 360,
+   "publish": 1763,
+   "saturation": 489.72,
+   "newBlogs": 11,
+   "postTitle": "카시오 공학용 계산기 추천, 솔브 속도 빠른 FX-570CW (FX-570EX 단종된 병행수입제품주의)",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224483194710"
+  },
+  {
+   "kw": "갤럭시에서아이폰",
+   "search": 360,
+   "publish": 64489,
+   "saturation": 17913.61,
+   "newBlogs": 13,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "한글글자수확인",
+   "search": 360,
+   "publish": 19677,
+   "saturation": 5465.83,
+   "newBlogs": 4,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "스케줄달력",
+   "search": 350,
+   "publish": 12640,
+   "saturation": 3611.43,
+   "newBlogs": 8,
+   "postTitle": "윈도우 바탕화면 달력, 위젯 설치와 일정 표시 방법",
+   "postDate": "2026.10.31",
+   "postUrl": "https://blog.naver.com/beompercar/224461997095"
+  },
+  {
+   "kw": "파일다운",
+   "search": 350,
+   "publish": 19993,
+   "saturation": 5712.29,
+   "newBlogs": 8,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "이미지번역기",
+   "search": 350,
+   "publish": 7082,
+   "saturation": 2023.43,
+   "newBlogs": 10,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "내통관번호찾기",
+   "search": 350,
+   "publish": 2767,
+   "saturation": 790.57,
+   "newBlogs": 7,
+   "postTitle": "내 개인통관번호 조회 방법, 개인통관번호 재발급 신청 한눈에 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "퀵링크",
+   "search": 340,
+   "publish": 4265,
+   "saturation": 1254.41,
+   "newBlogs": 7,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "갤럭시워치5출시일",
+   "search": 340,
+   "publish": 2114,
+   "saturation": 621.76,
+   "newBlogs": 7,
+   "postTitle": "갤럭시워치9 성능 가격 비교, 워치10 출시 기다릴 필요 있을까",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "스포티파이음악다운로드",
+   "search": 330,
+   "publish": 472,
+   "saturation": 143.03,
+   "newBlogs": 6,
+   "postTitle": "스포티파이 요금제, 무료와 프리미엄 베이직 차이는?",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "원드라이브용량",
+   "search": 330,
+   "publish": 7402,
+   "saturation": 2243.03,
+   "newBlogs": 6,
+   "postTitle": "구글드라이브 데스크탑 동기화 설정, 용량 부족 해결법",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481313518"
+  },
+  {
+   "kw": "갤럭시4",
+   "search": 330,
+   "publish": 72815,
+   "saturation": 22065.15,
+   "newBlogs": 17,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "아이폰애플워치연결",
+   "search": 330,
+   "publish": 5002,
+   "saturation": 1515.76,
+   "newBlogs": 7,
+   "postTitle": "애플워치 페어링 재설정, 해제 후 다시 연결하는 법",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457235896"
+  },
+  {
+   "kw": "음성파일변환",
+   "search": 330,
+   "publish": 3299,
+   "saturation": 999.7,
+   "newBlogs": 10,
+   "postTitle": "네이버클로바노트 유료 차이점과 음성 파일 다운 방법 총정리",
+   "postDate": "2026.11.04",
+   "postUrl": "https://blog.naver.com/beompercar/224472285375"
+  },
+  {
+   "kw": "아이폰전화번호복구",
+   "search": 320,
+   "publish": 2776,
+   "saturation": 867.5,
+   "newBlogs": 11,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "조용한채팅방숨김",
+   "search": 320,
+   "publish": 294,
+   "saturation": 91.88,
+   "newBlogs": 10,
+   "postTitle": "카톡 조용한 채팅방 설정, 숨김과 보관 해제 방법",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224457437606"
+  },
+  {
+   "kw": "오피스정품인증",
+   "search": 320,
+   "publish": 1217,
+   "saturation": 380.31,
+   "newBlogs": 4,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "네이버트렌드분석",
+   "search": 320,
+   "publish": 20533,
+   "saturation": 6416.56,
+   "newBlogs": 14,
+   "postTitle": "네이버 크리에이터어드바이저 활용법, 트렌드 분석과 수익 보는 법 총정리",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476892974"
+  },
+  {
+   "kw": "검색기록삭제",
+   "search": 310,
+   "publish": 37146,
+   "saturation": 11982.58,
+   "newBlogs": 14,
+   "postTitle": "구글 검색기록 삭제, 자동저장 끄기와 크롬 기록 차이",
+   "postDate": "2026.10.29",
+   "postUrl": "https://blog.naver.com/beompercar/224461120123"
+  },
+  {
+   "kw": "달력앱",
+   "search": 310,
+   "publish": 38436,
+   "saturation": 12398.71,
+   "newBlogs": 7,
+   "postTitle": "윈도우 바탕화면 달력, 위젯 설치와 일정 표시 방법",
+   "postDate": "2026.10.29",
+   "postUrl": "https://blog.naver.com/beompercar/224461997095"
+  },
+  {
+   "kw": "맞춤법검사기사람인",
+   "search": 310,
+   "publish": 0,
+   "saturation": 0.0,
+   "newBlogs": 5,
+   "postTitle": "글자수세기 계산기 사용법, 맞춤법검사기 포함 핵심 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224472012800"
+  },
+  {
+   "kw": "만천리맛집",
+   "search": 310,
+   "publish": 250,
+   "saturation": 80.65,
+   "newBlogs": 16,
+   "postTitle": "춘천 들기름 막국수 원조 만천리상회, 먹을텐데 나온 곳",
+   "postDate": "2026.11.24",
+   "postUrl": "https://blog.naver.com/beompercar/224490483896"
+  },
+  {
+   "kw": "번역사이트",
+   "search": 310,
+   "publish": 14474,
+   "saturation": 4669.03,
+   "newBlogs": 10,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "아이폰연락처백업",
+   "search": 310,
+   "publish": 4997,
+   "saturation": 1611.94,
+   "newBlogs": 9,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "스포티파이요금",
+   "search": 310,
+   "publish": 1412,
+   "saturation": 455.48,
+   "newBlogs": 13,
+   "postTitle": "스포티파이 요금제, 무료와 프리미엄 베이직 차이는?",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "스포티파이팟캐스트",
+   "search": 310,
+   "publish": 422,
+   "saturation": 136.13,
+   "newBlogs": 7,
+   "postTitle": "스포티파이 요금제 무료 프리미엄 베이직 차이, 가격과 웹 해지 방법",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "갤럭시핏기능",
+   "search": 310,
+   "publish": 2713,
+   "saturation": 875.16,
+   "newBlogs": 15,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "rnrf",
+   "search": 310,
+   "publish": 525,
+   "saturation": 169.35,
+   "newBlogs": 12,
+   "postTitle": "구글 플로우 무료 영상 만들기 사용법, ai 크레딧 충전 요금제 가격과 워터마크",
+   "postDate": "2026.11.25",
+   "postUrl": "https://blog.naver.com/beompercar/224491969476"
+  },
+  {
+   "kw": "토스페이스페이쿠폰사용법",
+   "search": 300,
+   "publish": 345,
+   "saturation": 115.0,
+   "newBlogs": null,
+   "postTitle": "토스 페이스페이 설정법과 혜택｜얼굴 등록·3% 적립·쿠폰 조건 정리",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224453335859"
+  },
+  {
+   "kw": "ok몰정품",
+   "search": 300,
+   "publish": 224,
+   "saturation": 74.67,
+   "newBlogs": 6,
+   "postTitle": "카시오 공학용 계산기 추천, 솔브 속도 빠른 FX-570CW (FX-570EX 단종된 병행수입제품주의)",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224483194710"
+  },
+  {
+   "kw": "카카오선물하기판매자센터",
+   "search": 300,
+   "publish": 705,
+   "saturation": 235.0,
+   "newBlogs": 4,
+   "postTitle": "카카오톡 이모티콘샵 할인 안됨 해결, 쿠폰 플러스 pc 싸게 사는법",
+   "postDate": "2026.11.13",
+   "postUrl": "https://blog.naver.com/beompercar/224476081993"
+  },
+  {
+   "kw": "무료음악스트리밍",
+   "search": 290,
+   "publish": 2891,
+   "saturation": 996.9,
+   "newBlogs": null,
+   "postTitle": "스포티파이 요금제, 무료와 프리미엄 베이직 차이는?",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224478630062"
+  },
+  {
+   "kw": "네이버상호등록",
+   "search": 290,
+   "publish": 11446,
+   "saturation": 3946.9,
+   "newBlogs": 8,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청 완전 가이드",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "아이폰삭제된사진복구",
+   "search": 290,
+   "publish": 2630,
+   "saturation": 906.9,
+   "newBlogs": 10,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "갤럭시버즈분실모드",
+   "search": 280,
+   "publish": 173,
+   "saturation": 61.79,
+   "newBlogs": 8,
+   "postTitle": "삼성파인드 앱 설치 사용방법, 분실모드 해제와 위치 정확도 웹사이트",
+   "postDate": "2026.11.26",
+   "postUrl": "https://blog.naver.com/beompercar/224493351909"
+  },
+  {
+   "kw": "오피스제품키",
+   "search": 280,
+   "publish": 4017,
+   "saturation": 1434.64,
+   "newBlogs": 8,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "문서번역",
+   "search": 280,
+   "publish": 28387,
+   "saturation": 10138.21,
+   "newBlogs": 13,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "gdrive",
+   "search": 280,
+   "publish": 854,
+   "saturation": 305.0,
+   "newBlogs": 5,
+   "postTitle": "구글드라이브 데스크탑 동기화 설정, 용량 부족 해결법",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481313518"
+  },
+  {
+   "kw": "갤럭시핏3출시일",
+   "search": 280,
+   "publish": 1121,
+   "saturation": 400.36,
+   "newBlogs": 14,
+   "postTitle": "갤럭시 핏4 출시 예정일 및 가격, 주요 기능 스펙 비교 정리",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "네이버통관번호",
+   "search": 280,
+   "publish": 1676,
+   "saturation": 598.57,
+   "newBlogs": 6,
+   "postTitle": "내 개인통관번호 조회 방법, 개인통관번호 재발급 신청 한눈에 요약",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "네이버쇼핑멤버십",
+   "search": 280,
+   "publish": 19946,
+   "saturation": 7123.57,
+   "newBlogs": 14,
+   "postTitle": "네이버멤버십 스튜던트 전환 차이점 놓치면 안 되는 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470595654"
+  },
+  {
+   "kw": "모바일인터넷속도측정",
+   "search": 270,
+   "publish": 7063,
+   "saturation": 2615.93,
+   "newBlogs": 13,
+   "postTitle": "인터넷 속도측정 fast 사이트, 핸드폰 KT SK 측정과 최저보장속도 정상수치",
+   "postDate": "2026.11.20",
+   "postUrl": "https://blog.naver.com/beompercar/224484457687"
+  },
+  {
+   "kw": "웹사이트번역",
+   "search": 270,
+   "publish": 5395,
+   "saturation": 1998.15,
+   "newBlogs": 7,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "동영상워터마크제거",
+   "search": 270,
+   "publish": 380,
+   "saturation": 140.74,
+   "newBlogs": 9,
+   "postTitle": "처음이라면? 무료 동영상편집어플 선택 기준 한눈에 요약",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224473639953"
+  },
+  {
+   "kw": "설문만들기",
+   "search": 270,
+   "publish": 26885,
+   "saturation": 9957.41,
+   "newBlogs": 12,
+   "postTitle": "네이버폼 만들기 결과 공유 방법, QR 코드 활용법 한눈에 요약",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224475839867"
+  },
+  {
+   "kw": "한글타자연습게임",
+   "search": 270,
+   "publish": 192,
+   "saturation": 71.11,
+   "newBlogs": 4,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "오피스설치",
+   "search": 260,
+   "publish": 23658,
+   "saturation": 9099.23,
+   "newBlogs": 10,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "폼만들기",
+   "search": 260,
+   "publish": 62018,
+   "saturation": 23853.08,
+   "newBlogs": 7,
+   "postTitle": "네이버폼 만들기 결과 공유 방법, QR 코드 활용법 한눈에 요약",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224475839867"
+  },
+  {
+   "kw": "오피스정품",
+   "search": 260,
+   "publish": 3731,
+   "saturation": 1435.0,
+   "newBlogs": 10,
+   "postTitle": "MS오피스 에듀케이션 무료 설치 방법, 정품키 등록 완전 가이드",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224471030986"
+  },
+  {
+   "kw": "네이버페이금액권",
+   "search": 260,
+   "publish": 15532,
+   "saturation": 5973.85,
+   "newBlogs": 7,
+   "postTitle": "N페이 상품권 할인 방법, 네이버페이로 최대 50% 할인받고 사는법",
+   "postDate": "2026.11.17",
+   "postUrl": "https://blog.naver.com/beompercar/224479887305"
+  },
+  {
+   "kw": "통관번호재발급",
+   "search": 260,
+   "publish": 1378,
+   "saturation": 530.0,
+   "newBlogs": 10,
+   "postTitle": "내 개인통관번호 조회 방법, 개인통관번호 재발급 신청 한눈에 요약",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "통관번호만들기",
+   "search": 260,
+   "publish": 3460,
+   "saturation": 1330.77,
+   "newBlogs": 11,
+   "postTitle": "내 개인통관번호 조회 방법, 개인통관번호 재발급 신청 한눈에 요약",
+   "postDate": "2026.11.06",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "갤럭시fit",
+   "search": 260,
+   "publish": 885,
+   "saturation": 340.38,
+   "newBlogs": 12,
+   "postTitle": "갤럭시 핏4 출시 예정일 가격, 기능 스펙 비교",
+   "postDate": "2026.11.05",
+   "postUrl": "https://blog.naver.com/beompercar/224473419271"
+  },
+  {
+   "kw": "디즈니+할인",
+   "search": 250,
+   "publish": 12972,
+   "saturation": 5188.8,
+   "newBlogs": 18,
+   "postTitle": "디즈니플러스 할인, 프리미엄 매달 4,760원 싸게 보는 법",
+   "postDate": "2026.11.16",
+   "postUrl": "https://blog.naver.com/beompercar/224479784472"
+  },
+  {
+   "kw": "번역기구글",
+   "search": 250,
+   "publish": 7457,
+   "saturation": 2982.8,
+   "newBlogs": 12,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "일본앱스토어기프트카드",
+   "search": 250,
+   "publish": 129,
+   "saturation": 51.6,
+   "newBlogs": 3,
+   "postTitle": "유튜브 프리미엄 일본 우회, 아이폰 기프트 카드 가입 방법과 이용 사례",
+   "postDate": "2026.10.22",
+   "postUrl": "https://blog.naver.com/beompercar/224450001658"
+  },
+  {
+   "kw": "주소번역기",
+   "search": 250,
+   "publish": 6074,
+   "saturation": 2429.6,
+   "newBlogs": 10,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "에어팟출시일",
+   "search": 240,
+   "publish": 2911,
+   "saturation": 1212.92,
+   "newBlogs": 5,
+   "postTitle": "에어팟 5세대 출시일·가격 정리,4세대보다 좋아진 점은?",
+   "postDate": "2026.10.26",
+   "postUrl": "https://blog.naver.com/beompercar/224455956786"
+  },
+  {
+   "kw": "공학용계산기사용법",
+   "search": 240,
+   "publish": 2345,
+   "saturation": 977.08,
+   "newBlogs": 9,
+   "postTitle": "카시오 공학용 계산기 추천, 솔브 속도 빠른 FX-570CW (FX-570EX 단종된 병행수입제품주의)",
+   "postDate": "2026.11.19",
+   "postUrl": "https://blog.naver.com/beompercar/224483194710"
+  },
+  {
+   "kw": "인스타그램스토리몰래보기사이트",
+   "search": 240,
+   "publish": 198,
+   "saturation": 82.5,
+   "newBlogs": 6,
+   "postTitle": "인스타 스토리 몰래보기, 비행기모드 아직 통할까?",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224469703396"
+  },
+  {
+   "kw": "갤럭시워치혈당측정",
+   "search": 240,
+   "publish": 174,
+   "saturation": 72.5,
+   "newBlogs": null,
+   "postTitle": "갤럭시워치9 성능 가격, 워치10 기다릴 필요 있을까?",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224477688999"
+  },
+  {
+   "kw": "네이버안전거래정산",
+   "search": 240,
+   "publish": 3610,
+   "saturation": 1504.17,
+   "newBlogs": 8,
+   "postTitle": "네이버페이 고객확인제도 재이행, 안내 메일 받았다면 기한과 등록 방법은?",
+   "postDate": "2026.11.05",
+   "postUrl": "https://blog.naver.com/beompercar/224470192680"
+  },
+  {
+   "kw": "번역사진",
+   "search": 240,
+   "publish": 44598,
+   "saturation": 18582.5,
+   "newBlogs": 15,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "챗지피티한도",
+   "search": 230,
+   "publish": 1155,
+   "saturation": 502.17,
+   "newBlogs": 15,
+   "postTitle": "챗지피티 플러스 한도 12월부터 바뀐다, 코덱스 사용량 통합",
+   "postDate": "2026.11.11",
+   "postUrl": "https://blog.naver.com/beompercar/224480658163"
+  },
+  {
+   "kw": "갤럭시사진공유",
+   "search": 230,
+   "publish": 12935,
+   "saturation": 5623.91,
+   "newBlogs": 13,
+   "postTitle": "퀵쉐어 사용법, 갤럭시 아이폰 연결과 사진 전송 꿀팁",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224473174784"
+  },
+  {
+   "kw": "한글타자게임",
+   "search": 220,
+   "publish": 404,
+   "saturation": 183.64,
+   "newBlogs": 3,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.10",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "드라이브구글",
+   "search": 220,
+   "publish": 10587,
+   "saturation": 4812.27,
+   "newBlogs": 14,
+   "postTitle": "구글드라이브 데스크탑 다운로드 동기화 설정, 용량 부족 해결법",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224481313518"
+  },
+  {
+   "kw": "타자영어로",
+   "search": 220,
+   "publish": 2359,
+   "saturation": 1072.27,
+   "newBlogs": null,
+   "postTitle": "한글 타자연습 사이트 추천, 한컴 타자연습 설치 없이 이용 방법",
+   "postDate": "2026.11.09",
+   "postUrl": "https://blog.naver.com/beompercar/224476073727"
+  },
+  {
+   "kw": "배경화면사진",
+   "search": 210,
+   "publish": 68156,
+   "saturation": 32455.24,
+   "newBlogs": null,
+   "postTitle": "크리스마스 배경화면 무료 사이트, 아이폰 갤럭시 추천 모음",
+   "postDate": "2026.10.27",
+   "postUrl": "https://blog.naver.com/beompercar/224462030965"
+  },
+  {
+   "kw": "에어팟4출시일",
+   "search": 210,
+   "publish": 1706,
+   "saturation": 812.38,
+   "newBlogs": null,
+   "postTitle": "에어팟 5세대 출시일·가격 정리,4세대보다 좋아진 점은?",
+   "postDate": "2026.10.25",
+   "postUrl": "https://blog.naver.com/beompercar/224455956786"
+  },
+  {
+   "kw": "사이트번역",
+   "search": 210,
+   "publish": 14465,
+   "saturation": 6888.1,
+   "newBlogs": 7,
+   "postTitle": "네이버 파파고 번역기 pc 모바일 앱 사용법, 이미지 사진 번역과 다운로드",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "범도",
+   "search": 210,
+   "publish": 179,
+   "saturation": 85.24,
+   "newBlogs": 1,
+   "postTitle": "네이버 번역기 파파고 pc 및 모바일 앱 사용법, 이렇게 쓰고 있었나요?",
+   "postDate": "2026.11.14",
+   "postUrl": "https://blog.naver.com/beompercar/224476841181"
+  },
+  {
+   "kw": "애플워치알림끄기",
+   "search": 210,
+   "publish": 1234,
+   "saturation": 587.62,
+   "newBlogs": null,
+   "postTitle": "카톡 알림 안옴 오류 고민 끝! 아이폰 갤럭시 애플 워치 설정법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224471962669"
+  },
+  {
+   "kw": "개인통관번호만들기",
+   "search": 210,
+   "publish": 2024,
+   "saturation": 963.81,
+   "newBlogs": null,
+   "postTitle": "내 개인통관번호 조회 방법, 개인통관번호 재발급 신청 한눈에 요약",
+   "postDate": "2026.11.05",
+   "postUrl": "https://blog.naver.com/beompercar/224473089011"
+  },
+  {
+   "kw": "사이트맵",
+   "search": 200,
+   "publish": 11685,
+   "saturation": 5842.5,
+   "newBlogs": null,
+   "postTitle": "네이버 서치어드바이저 등록 방법, 블로그 사이트맵 제출과 검색 안됨 해결",
+   "postDate": "2026.11.25",
+   "postUrl": "https://blog.naver.com/beompercar/224490735818"
+  },
+  {
+   "kw": "스마트플레이스관리",
+   "search": 200,
+   "publish": 8985,
+   "saturation": 4492.5,
+   "newBlogs": null,
+   "postTitle": "네이버 스마트플레이스 등록 방법, 관리자 신청 완전 가이드",
+   "postDate": "2026.11.07",
+   "postUrl": "https://blog.naver.com/beompercar/224474209709"
+  },
+  {
+   "kw": "아이폰공동구매",
+   "search": 200,
+   "publish": 1497,
+   "saturation": 748.5,
+   "newBlogs": null,
+   "postTitle": "아이폰 싸게 사는 법, 피클플러스에서 아이폰 공동구매",
+   "postDate": "2026.11.01",
+   "postUrl": "https://blog.naver.com/beompercar/224462880199"
+  },
+  {
+   "kw": "높은모니터암",
+   "search": 200,
+   "publish": 3490,
+   "saturation": 1745.0,
+   "newBlogs": 15,
+   "postTitle": "노스바유 싱글 높이조절 모니터암 추천, 가성비 27인치 모니터암 거치대 간편 설치 후기",
+   "postDate": "2026.11.12",
+   "postUrl": "https://blog.naver.com/beompercar/224474852737"
+  },
+  {
+   "kw": "아이폰백업삭제",
+   "search": 200,
+   "publish": 7279,
+   "saturation": 3639.5,
+   "newBlogs": 16,
+   "postTitle": "아이폰 공장초기화 방법, 실수로 지운 사진 연락처 삭제복구 해결 방법",
+   "postDate": "2026.11.08",
+   "postUrl": "https://blog.naver.com/beompercar/224470872195"
+  },
+  {
+   "kw": "오늘의캐시워크정답",
+   "search": 200,
+   "publish": 3052,
+   "saturation": 1526.0,
+   "newBlogs": null,
+   "postTitle": "카카오페이퀴즈 오늘 정답, 캐시워크 퀴즈 정답과 포인트 적립 조건",
+   "postDate": "2026.11.18",
+   "postUrl": "https://blog.naver.com/beompercar/224481738547"
+  }
+ ]
+}
