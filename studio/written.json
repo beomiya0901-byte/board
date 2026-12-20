@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20 13:43",
+ "updatedAt": "2026-12-20 14:09",
  "note": "범도리 블로그에 이미 쓴 글(발행·임시저장)의 제목과 핵심 키워드. 추천 키워드가 여기와 겹치면 스튜디오에서 숨긴다. posts는 RSS로 발행 확인된 글(순위 추적용, 발행완료). drafts는 임시저장 글(keyword·title·status·savedAt).",
  "keywords": [
   "17 프로와 카메라 배터리 차이는",
@@ -1441,6 +1441,13 @@
  ],
  "posts": [
   {
+   "keyword": "갤럭시 아이폰",
+   "title": "“애플 예전만 못해” 결국 뒤집힌 갤럭시 아이폰 점유율",
+   "url": "https://blog.naver.com/beompercar/224523836960",
+   "status": "발행완료",
+   "publishedAt": "2026-12-20"
+  },
+  {
    "keyword": "애플페이 사용처",
    "title": "서울서 애플페이만 쓰려다 \"이런 난장판은 처음\"",
    "url": "https://blog.naver.com/beompercar/224523799110",
@@ -2744,18 +2751,6 @@
   }
  ],
  "drafts": [
-  {
-   "keyword": "갤럭시 아이폰",
-   "keywords": [
-    "갤럭시 아이폰",
-    "스마트폰 점유율",
-    "갤럭시 아이폰 비교",
-    "갤럭시 통화녹음"
-   ],
-   "title": "“애플 예전만 못해” 결국 뒤집힌 갤럭시 아이폰 점유율",
-   "status": "임시저장",
-   "savedAt": "2026-12-20T13:43:00+09:00"
-  },
   {
    "keyword": "viaim",
    "keywords": [
