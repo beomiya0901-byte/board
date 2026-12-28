@@ -11,7 +11,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <!-- 배포할 때마다 이 값을 현재 시각으로 올려 주세요. [새로고침] 버튼이 이 값으로 새 HTML을 판별한다 -->
-<meta name="studio-build" content="2026-11-28T11:17:50+09:00">
+<meta name="studio-build" content="2026-12-28T17:32:46+09:00">
 <title>키워드 스튜디오</title>
 <meta name="description" content="블로그 키워드를 모으고, 경쟁강도를 계산하고, 보관함과 발행까지 관리하는 개인용 키워드 스튜디오.">
 <meta name="theme-color" content="#f3f4f7">
@@ -647,6 +647,7 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:var(--brand);margin:0
 }
 .rec-badge.s{background:linear-gradient(135deg,#4d55cf,#7b5bf2);color:#fff;border-color:transparent}
 .rec-badge.a{background:var(--good-bg);color:var(--good);border-color:var(--good-line)}
+.rec-badge.mega{background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(220,38,38,.28)}
 .rec-badge.big{background:var(--gold-bg);color:var(--gold);border-color:var(--gold-line)}
 .rec-badge.sub{background:var(--surface-3);color:var(--text-2)}
 .rec-metrics{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:12.5px;color:var(--text-2)}
@@ -1658,6 +1659,20 @@ function recFlag(it){
 function recType(it){
   return String(it.keywordType || '').trim();
 }
+/* 초대형 → 대형빈집 → 알짜세부 → 기타 순 정렬용 순위 */
+function recTypeRank(it){
+  var t = recType(it);
+  return t === '초대형' ? 0 : t === '대형빈집' ? 1 : t === '알짜세부' ? 2 : 3;
+}
+function recTypeCls(t){
+  return t === '초대형' ? 'mega' : t === '대형빈집' ? 'big' : 'sub';
+}
+function recTypeDesc(t){
+  if(t === '초대형') return '(월 검색 10만 이상·포화도 3% 이하·블로그 8칸+)';
+  if(t === '대형빈집') return '(월 검색 1만~10만 미만·큰 키워드)';
+  if(t === '알짜세부') return '(월 검색 3,000~10,000·발행 100 이하)';
+  return '';
+}
 function recCard(it, i){
   var g = String(it.grade || '');
   var cls = g.indexOf('S') === 0 ? 's' : 'a';
@@ -1666,7 +1681,7 @@ function recCard(it, i){
   var flagCls = flag === 'adopt' ? 'adopt' : 'done';
   var tags = [];
   var type = recType(it);
-  if(type) tags.push('프리셋 ' + type + (type === '대형빈집' ? '(월 검색 1만 이상)' : '(월 검색 1만 미만)'));
+  if(type) tags.push('프리셋 ' + type + recTypeDesc(type));
   if(it.entry) tags.push('진입 가능성 ' + it.entry);
   if(it.speed) tags.push('진입 속도 ' + it.speed);
   if(it.blogSlots) tags.push('블로그 자리 ' + it.blogSlots + '칸');
@@ -1674,7 +1689,7 @@ function recCard(it, i){
   return '<article class="rec-card" data-kw="' + esc(it.keyword) + '">' +
     '<div class="rec-top"><strong class="rec-kw">' + esc(it.keyword) + '</strong>' +
       (flagLabel ? '<span class="rec-flag ' + flagCls + '">' + esc(flagLabel) + '</span>' : '') +
-      (type ? '<span class="rec-badge ' + (type === '대형빈집' ? 'big' : 'sub') + '">' + esc(type) + '</span>' : '') +
+      (type ? '<span class="rec-badge ' + recTypeCls(type) + '">' + esc(type) + '</span>' : '') +
       '<span class="rec-badge ' + cls + '">' + esc(g) + '</span></div>' +
     '<div class="rec-metrics"><span>검색량 월 <b>' + num(it.monthlySearch) + '</b>회</span>' +
       (it.monthlyPublish != null ? '<span>발행 <b>' + num(it.monthlyPublish) + '</b>건</span>' : '') +
@@ -1721,7 +1736,7 @@ function buildRecPrompt(it){
   lines.push('[메인 키워드]');
   lines.push('- ' + it.keyword + ' · ' + it.grade + ' · 월 검색 ' + num(it.monthlySearch) +
     (it.monthlyPublish != null ? ' · 월 발행 ' + num(it.monthlyPublish) : '') + ' · 포화도 ' + recPct(it.saturation));
-  if(it.keywordType) lines.push('- 프리셋: ' + it.keywordType + (it.keywordType === '대형빈집' ? ' (월 검색 1만 이상·큰 키워드)' : ' (월 검색 1만 미만·틈새 키워드)'));
+  if(it.keywordType) lines.push('- 프리셋: ' + it.keywordType + (recTypeDesc(it.keywordType) ? ' ' + recTypeDesc(it.keywordType) : ''));
   if(it.reason) lines.push('- 블톡 메모: ' + it.reason);
   return lines.concat(detailLines(it)).join('\n');
 }
@@ -1937,6 +1952,8 @@ function mergedEntries(){
     var n = normK(e.it.keyword);
     return !(n && taken[n]);                            /* 같은 키워드는 담아 둔 카드 하나만 */
   }).sort(function(a,b){
+    var ta = recTypeRank(a.it), tb = recTypeRank(b.it);
+    if(ta !== tb) return ta - tb;                     /* 초대형 → 대형빈집 → 알짜세부 → 기타 */
     if(s === 'vol') return (Number(b.it.monthlySearch) || 0) - (Number(a.it.monthlySearch) || 0);
     if(s === 'comp'){
       var ca = Number(a.it.saturation), cb = Number(b.it.saturation);
