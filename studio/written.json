@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27 02:18",
+ "updatedAt": "2026-12-28 17:05",
  "note": "범도리 블로그에 이미 쓴 글(발행·임시저장)의 제목과 핵심 키워드. 추천 키워드가 여기와 겹치면 스튜디오에서 숨긴다. posts는 RSS로 발행 확인된 글(순위 추적용, 발행완료). drafts는 임시저장 글(keyword·title·status·savedAt).",
  "keywords": [
   "00682",
@@ -1999,6 +1999,13 @@
  ],
  "posts": [
   {
+   "keyword": "도레미 AI",
+   "title": "도레미 AI로 AI 노래 만들기, 한국어 발음이 가장 자연스러운 모델은?",
+   "url": "https://blog.naver.com/beompercar/224533719285",
+   "status": "발행완료",
+   "publishedAt": "2026-12-28"
+  },
+  {
    "keyword": "춘천 소고기 맛집",
    "title": "춘천 소고기 맛집 야키니쿠승우, 기념일 데이트로 간 퇴계동 맛집",
    "url": "https://blog.naver.com/beompercar/224531951600",
@@ -3837,20 +3844,6 @@
    "title": "eml 파일열기 안 될 때, 윈도우 메일 앱 대신 여는 법과 PDF 변환",
    "status": "임시저장",
    "savedAt": "2026-12-25T05:17:00+09:00"
-  },
-  {
-   "keyword": "도레미 AI",
-   "keywords": [
-    "도레미 AI",
-    "Doremi AI",
-    "AI 노래 만들기",
-    "AI 작곡",
-    "Suno AI",
-    "유튜브 배경음악"
-   ],
-   "title": "도레미 AI로 AI 노래 만들기, 한국어 발음이 가장 자연스러운 모델은?",
-   "status": "임시저장",
-   "savedAt": "2026-12-25T04:41:00+09:00"
   },
   {
    "keyword": "기아 발레모드",
