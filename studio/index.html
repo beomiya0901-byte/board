@@ -11,7 +11,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <!-- 배포할 때마다 이 값을 현재 시각으로 올려 주세요. [새로고침] 버튼이 이 값으로 새 HTML을 판별한다 -->
-<meta name="studio-build" content="2026-12-28T17:32:46+09:00">
+<meta name="studio-build" content="2026-12-28T17:58:59+09:00">
 <title>키워드 스튜디오</title>
 <meta name="description" content="블로그 키워드를 모으고, 경쟁강도를 계산하고, 보관함과 발행까지 관리하는 개인용 키워드 스튜디오.">
 <meta name="theme-color" content="#f3f4f7">
@@ -670,6 +670,29 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:var(--brand);margin:0
 .rec-ac{margin:8px 0 0;line-height:1.5;overflow-wrap:anywhere}
 .rec-posts{margin:8px 0 0;padding-left:18px;line-height:1.5}
 .rec-posts a{color:var(--text);overflow-wrap:anywhere}
+/* 🚗 신차·후킹 재료 — 자동차 추천 카드의 carHook 값이 있을 때만 그린다 */
+.carhook{
+  border:1px solid var(--line);border-radius:13px;background:var(--surface-2);
+  padding:11px 12px;display:flex;flex-direction:column;gap:8px;min-width:0;
+}
+.ch-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.ch-title{font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--text)}
+.ch-date{font-size:10.5px;font-weight:800;color:var(--brand);background:var(--brand-soft);
+  border:1px solid var(--line);border-radius:999px;padding:2px 8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ch-news{font-size:13px;font-weight:750;line-height:1.45;color:var(--text);overflow-wrap:anywhere}
+a.ch-news{color:var(--brand)}
+.ch-block{display:flex;flex-direction:column;gap:4px;min-width:0}
+.ch-label{font-size:10.5px;font-weight:800;color:var(--text-3);letter-spacing:.01em}
+.ch-reacts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.ch-reacts li{font-size:12.5px;line-height:1.5;color:var(--text-2);overflow-wrap:anywhere}
+.ch-quote{color:var(--text)}
+.ch-src{font-size:11px;font-weight:700;white-space:nowrap;margin-left:4px}
+.ch-price{font-size:12.5px;color:var(--text-2)}
+.ch-price b{color:var(--text);font-weight:800;font-variant-numeric:tabular-nums}
+.ch-trim{font-size:12px;color:var(--text-2);line-height:1.5;overflow-wrap:anywhere}
+.ch-rivals{display:flex;flex-wrap:wrap;gap:5px}
+.ch-rival{font-size:11px;font-weight:700;color:var(--text-2);background:var(--surface);
+  border:1px solid var(--line);border-radius:8px;padding:3px 7px;white-space:nowrap}
 .rec-hidden{grid-column:1/-1;margin:2px 0 0;font-size:12px;color:var(--text-3);line-height:1.5}
 .rec-state strong{display:block;color:var(--text);font-weight:800;margin-bottom:4px}
 @media (min-width:880px){
@@ -1332,7 +1355,7 @@ function normKw(k){
   if(k.vol != null && !isNaN(Number(k.vol))) o.vol = toNum(k.vol);
   if(typeof k.analysisPending === 'boolean') o.analysisPending = k.analysisPending;
   /* 추천에서 넘어온 세부 분석은 하나도 버리지 않고 그대로 보관한다(브리핑·세부 키워드·자동완성·상위 글·광고 경쟁·블로그 자리) */
-  ['saturation','briefing','subKeywords','autocomplete','topPosts','entry','speed','adComp','blogSlots'].forEach(function(f){
+  ['saturation','briefing','subKeywords','autocomplete','topPosts','entry','speed','adComp','blogSlots','carHook'].forEach(function(f){
     if(k[f] != null && k[f] !== '') o[f] = k[f];
   });
   return o;
@@ -1698,6 +1721,7 @@ function recCard(it, i){
     (tags.length ? '<div class="rec-extra">' + tags.map(function(t){
       return '<span class="rec-tag">' + esc(t) + '</span>';
     }).join('') + '</div>' : '') +
+    carHookHtml(it) +
     recDetails(it) +
     '<div class="rec-actions">' +
       '<button class="btn primary sm" data-act="rec-write" data-idx="' + i + '">이 키워드로 작성하기</button>' +
@@ -1716,6 +1740,85 @@ function recList(v){
   }).filter(Boolean) : [];
 }
 function recPosts(it){ return Array.isArray(it.topPosts) ? it.topPosts.filter(function(p){ return p && String(p.url||'').trim(); }) : []; }
+/* http:// · https:// 주소만 링크로 허용한다 (javascript:·data: 등 차단) */
+function safeHttpUrl(u){
+  var s = String(u == null ? '' : u).trim();
+  if(!s) return '';
+  return /^https?:\/\/[^\s"'<>]+$/i.test(s) ? s : '';
+}
+/* 자동차 항목의 carHook(선택) → 방어적으로 정리. 쓸 수 있는 값이 하나도 없으면 null */
+function carHookOf(it){
+  var ch = it && it.carHook;
+  if(!ch || typeof ch !== 'object' || Array.isArray(ch)) return null;
+  function txt(v){ return (v == null) ? '' : String(v).replace(/\s+/g, ' ').trim(); }
+  var newsDate = txt(ch.newsDate), newsTitle = txt(ch.newsTitle), newsUrl = safeHttpUrl(ch.newsUrl);
+  var rawReact = Array.isArray(ch.reactions) ? ch.reactions
+    : (typeof ch.reactions === 'string' && ch.reactions.trim() ? [ch.reactions] : []);
+  var reactions = [];
+  rawReact.forEach(function(r){
+    if(r == null) return;
+    if(typeof r === 'object'){
+      var t = txt(r.text != null ? r.text : (r.quote != null ? r.quote : r.title));
+      if(t) reactions.push({ text:t, url:safeHttpUrl(r.url) });
+    }else{
+      var t2 = txt(r);
+      if(t2) reactions.push({ text:t2, url:'' });
+    }
+  });
+  reactions = reactions.slice(0, 3);
+  var rawRival = Array.isArray(ch.rivals) ? ch.rivals
+    : (typeof ch.rivals === 'string' && ch.rivals.trim() ? ch.rivals.split(/[,/·]/) : []);
+  var rivals = rawRival.map(function(x){
+    if(x && typeof x === 'object') return txt(x.name != null ? x.name : (x.text || ''));
+    return txt(x);
+  }).filter(Boolean).slice(0, 4);
+  var startPrice = txt(ch.startPrice), trimDiff = txt(ch.trimDiff);
+  if(!newsDate && !newsTitle && !newsUrl && !reactions.length && !startPrice && !trimDiff && !rivals.length) return null;
+  return { newsDate:newsDate, newsTitle:newsTitle, newsUrl:newsUrl, reactions:reactions,
+    startPrice:startPrice, trimDiff:trimDiff, rivals:rivals };
+}
+function carHookHtml(it){
+  var ch = carHookOf(it);
+  if(!ch) return '';
+  var h = '<div class="carhook" data-carhook="1"><div class="ch-head"><span class="ch-title">🚗 신차·후킹 재료</span>' +
+    (ch.newsDate ? '<span class="ch-date">' + esc(ch.newsDate) + '</span>' : '') + '</div>';
+  if(ch.newsTitle || ch.newsUrl){
+    h += ch.newsUrl
+      ? '<a class="ch-news" href="' + esc(ch.newsUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(ch.newsTitle || ch.newsUrl) + '</a>'
+      : '<div class="ch-news">' + esc(ch.newsTitle) + '</div>';
+  }
+  if(ch.reactions.length){
+    h += '<div class="ch-block"><div class="ch-label">실제 반응</div><ul class="ch-reacts">' + ch.reactions.map(function(r){
+      return '<li><span class="ch-quote">“' + esc(r.text) + '”</span>' +
+        (r.url ? '<a class="ch-src" href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">출처 ↗</a>' : '') + '</li>';
+    }).join('') + '</ul></div>';
+  }
+  if(ch.startPrice || ch.trimDiff){
+    h += '<div class="ch-block"><div class="ch-label">가격·트림</div>' +
+      (ch.startPrice ? '<div class="ch-price">시작 <b>' + esc(ch.startPrice) + '</b></div>' : '') +
+      (ch.trimDiff ? '<div class="ch-trim">' + esc(ch.trimDiff) + '</div>' : '') + '</div>';
+  }
+  if(ch.rivals.length){
+    h += '<div class="ch-block"><div class="ch-label">경쟁차</div><div class="ch-rivals">' +
+      ch.rivals.map(function(x){ return '<span class="ch-rival">' + esc(x) + '</span>'; }).join('') + '</div></div>';
+  }
+  return h + '</div>';
+}
+function carHookLines(it){
+  var ch = carHookOf(it);
+  if(!ch) return [];
+  var lines = ['', '[신차·후킹 재료]'];
+  if(ch.newsDate || ch.newsTitle || ch.newsUrl){
+    lines.push('- 소식: ' + [ch.newsDate, ch.newsTitle, ch.newsUrl].filter(Boolean).join(' · '));
+  }
+  ch.reactions.forEach(function(r){
+    lines.push('- 실제 반응: "' + r.text + '"' + (r.url ? ' (출처 ' + r.url + ')' : ''));
+  });
+  if(ch.startPrice) lines.push('- 시작 가격: ' + ch.startPrice);
+  if(ch.trimDiff) lines.push('- 트림별 가격: ' + ch.trimDiff);
+  if(ch.rivals.length) lines.push('- 경쟁차: ' + ch.rivals.join(', '));
+  return lines;
+}
 function recDetails(it){
   var subs = recSubs(it), ac = recList(it.autocomplete), posts = recPosts(it);
   if(!subs.length && !ac.length && !posts.length) return '';
@@ -1743,6 +1846,7 @@ function buildRecPrompt(it){
 /* 상세 데이터(브리핑·세부 키워드·자동완성·상위 글) → 프롬프트 줄 */
 function detailLines(it){
   var lines = briefLines(it);
+  lines = lines.concat(carHookLines(it));
   var subs = recSubs(it);
   if(subs.length){
     lines.push('');
@@ -1788,7 +1892,7 @@ function recHasAnalysis(it){
   var brief = (b && typeof b === 'object' && !Array.isArray(b))
     ? !!(String(b.verdict || '').trim() || recList(b.checks).length || recList(b.strategy).length)
     : recList(b).length > 0;
-  return !!(brief || recSubs(it).length || recList(it.autocomplete).length || recPosts(it).length);
+  return !!(brief || recSubs(it).length || recList(it.autocomplete).length || recPosts(it).length || carHookOf(it));
 }
 /* 추천 카드 → 보관함(채택) 항목. 세부 분석은 하나도 버리지 않고 통째로 넘긴다 */
 function recToKw(it){
@@ -1798,7 +1902,7 @@ function recToKw(it){
     id: nid(), kw: it.keyword, vol: search, docs: publish, grade: it.grade, status:'채택',
     memo: '블톡 ' + it.grade + ' · 포화도 ' + recPct(it.saturation) + (it.reason ? ' · ' + it.reason : ''),
     saturation: it.saturation != null ? it.saturation : '',
-    briefing: it.briefing, subKeywords: it.subKeywords, autocomplete: it.autocomplete, topPosts: it.topPosts,
+    briefing: it.briefing, subKeywords: it.subKeywords, autocomplete: it.autocomplete, topPosts: it.topPosts, carHook: it.carHook,
     entry: it.entry, speed: it.speed, adComp: it.adComp, blogSlots: it.blogSlots,
     analysisPending: recHasAnalysis(it) ? false : undefined,
     createdAt: new Date().toISOString()
@@ -2239,7 +2343,8 @@ function kwAsDetail(k){
     briefing: k.briefing,
     subKeywords: k.subKeywords,
     autocomplete: k.autocomplete,
-    topPosts: k.topPosts
+    topPosts: k.topPosts,
+    carHook: k.carHook
   };
 }
 function buildPrompt(k){
