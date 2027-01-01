@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02 02:01",
+ "updatedAt": "2027-01-02 02:02",
  "note": "범도리 블로그에 이미 쓴 글(발행·임시저장)의 제목과 핵심 키워드. 추천 키워드가 여기와 겹치면 스튜디오에서 숨긴다. posts는 RSS로 발행 확인된 글(순위 추적용, 발행완료). drafts는 임시저장 글(keyword·title·status·savedAt).",
  "keywords": [
   "00682",
@@ -2100,6 +2100,54 @@
    "keywordType": "대형빈집"
   },
   {
+   "keyword": "배민클럽 해지",
+   "title": "배민클럽 해지 방법, 환불 되는 경우는?",
+   "url": "https://blog.naver.com/beompercar/224539224691",
+   "status": "발행완료",
+   "publishedAt": "2027-01-01",
+   "keywordType": ""
+  },
+  {
+   "keyword": "더뉴산타페",
+   "title": "\"딱 17만원 차이\" 더뉴산타페 가격과 쏘렌토 비교",
+   "url": "https://blog.naver.com/beompercar/224538218221",
+   "status": "발행완료",
+   "publishedAt": "2026-12-31",
+   "keywordType": "대형빈집"
+  },
+  {
+   "keyword": "캔바",
+   "title": "캔바 ai 코라 사용법, 무료 월간 한도 아끼는 법",
+   "url": "https://blog.naver.com/beompercar/224537971914",
+   "status": "발행완료",
+   "publishedAt": "2026-12-31",
+   "keywordType": ""
+  },
+  {
+   "keyword": "울트라뷰어",
+   "title": "울트라뷰어 다운로드, 팀뷰어 대신 무료 원격",
+   "url": "https://blog.naver.com/beompercar/224537176036",
+   "status": "발행완료",
+   "publishedAt": "2026-12-30",
+   "keywordType": "알짜세부"
+  },
+  {
+   "keyword": "개인통관번호조회",
+   "title": "개인통관번호 조회, 우편번호 틀리면 통관 보류",
+   "url": "https://blog.naver.com/beompercar/224536774465",
+   "status": "발행완료",
+   "publishedAt": "2026-12-30",
+   "keywordType": ""
+  },
+  {
+   "keyword": "렉서스es350e",
+   "title": "\"130만원 더 싸다\" 렉서스 ES350e 가격",
+   "url": "https://blog.naver.com/beompercar/224536024177",
+   "status": "발행완료",
+   "publishedAt": "2026-12-30",
+   "keywordType": "대형빈집"
+  },
+  {
    "keyword": "네이버번역기",
    "title": "네이버 번역기 쓰는법, 검색창에서 읽어주기까지",
    "url": "https://blog.naver.com/beompercar/224535230602",
@@ -4025,71 +4073,6 @@
    "keywordType": ""
   },
   {
-   "keyword": "캔바",
-   "keywords": [
-    "캔바",
-    "캔바 ai",
-    "캔바 코라",
-    "캔바 코라 월간 한도",
-    "캔바 무료",
-    "캔바 ai ppt",
-    "캔바 사용법"
-   ],
-   "title": "캔바 ai 코라 사용법, 무료 월간 한도 아끼는 법",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T08:38:00+09:00",
-   "keywordType": ""
-  },
-  {
-   "keyword": "개인통관번호조회",
-   "keywords": [
-    "개인통관번호조회",
-    "내 개인통관번호 조회",
-    "관세청 개인통관번호 조회",
-    "개인통관번호재발급",
-    "개인통관번호 배송 조회",
-    "개인통관고유부호 유효기간",
-    "전자상거래 통관포털"
-   ],
-   "title": "개인통관번호 조회, 우편번호 틀리면 통관 보류",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T08:26:00+09:00",
-   "keywordType": ""
-  },
-  {
-   "keyword": "울트라뷰어",
-   "keywords": [
-    "울트라뷰어",
-    "울트라뷰어 설치",
-    "울트라뷰어 다운로드",
-    "울트라뷰어 원격방법",
-    "울트라뷰어 모바일",
-    "울트라뷰어 사용법",
-    "ultraviewer"
-   ],
-   "title": "울트라뷰어 다운로드, 팀뷰어 대신 무료 원격",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": "알짜세부"
-  },
-  {
-   "keyword": "렉서스es350e",
-   "keywords": [
-    "렉서스es350e",
-    "렉서스 es350e 가격",
-    "렉서스 es350e vip",
-    "렉서스 es350e 제원",
-    "렉서스 es350e 전비",
-    "렉서스 es350e 주행거리",
-    "ES350h",
-    "ES500e"
-   ],
-   "title": "\"130만원 더 싸다\" 렉서스 ES350e 가격",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": "대형빈집"
-  },
-  {
    "keyword": "sk렌트카",
    "keywords": [
     "sk렌트카",
@@ -4119,20 +4102,6 @@
    "status": "임시저장",
    "savedAt": "2026-12-29T01:40:00+09:00",
    "keywordType": "알짜세부"
-  },
-  {
-   "keyword": "배민클럽 해지",
-   "keywords": [
-    "배민클럽 해지",
-    "배민클럽 해지방법",
-    "배민클럽 해지 환불",
-    "배민클럽 해지예약",
-    "배민클럽 가격"
-   ],
-   "title": "배민클럽 해지 방법, 환불 되는 경우는?",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": ""
   },
   {
    "keyword": "더콜 스팸 조회",
@@ -4540,25 +4509,6 @@
    "title": "아정당 휴대폰 공짜폰 조건, 185일 요금제",
    "status": "임시저장",
    "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": "대형빈집"
-  },
-  {
-   "keyword": "더뉴산타페",
-   "keywords": [
-    "더뉴산타페",
-    "더뉴싼타페",
-    "더뉴산타페 가격",
-    "더뉴산타페 가격표",
-    "더뉴산타페 하이브리드",
-    "더뉴산타페 블랙잉크",
-    "2027 싼타페 가격",
-    "싼타페 h-pick",
-    "쏘렌토 하이브리드",
-    "더뉴산타페 색상"
-   ],
-   "title": "\"딱 17만원 차이\" 더뉴산타페 가격과 쏘렌토 비교",
-   "status": "임시저장",
-   "savedAt": "2026-12-28T20:43:00+09:00",
    "keywordType": "대형빈집"
   }
  ]
