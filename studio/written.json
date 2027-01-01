@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02 01:36",
+ "updatedAt": "2027-01-02 02:01",
  "note": "범도리 블로그에 이미 쓴 글(발행·임시저장)의 제목과 핵심 키워드. 추천 키워드가 여기와 겹치면 스튜디오에서 숨긴다. posts는 RSS로 발행 확인된 글(순위 추적용, 발행완료). drafts는 임시저장 글(keyword·title·status·savedAt).",
  "keywords": [
   "00682",
@@ -2068,6 +2068,38 @@
  ],
  "posts": [
   {
+   "keyword": "pc화면캡쳐",
+   "title": "pc화면캡쳐 외워둘 핵심 단축키 3가지와 저장 위치",
+   "url": "https://blog.naver.com/beompercar/224539976483",
+   "status": "발행완료",
+   "publishedAt": "2027-01-02",
+   "keywordType": "대형빈집"
+  },
+  {
+   "keyword": "아이폰 비번 변경",
+   "title": "아이폰 비번 변경, 보안 지연 1시간 뜰 때",
+   "url": "https://blog.naver.com/beompercar/224539938084",
+   "status": "발행완료",
+   "publishedAt": "2027-01-02",
+   "keywordType": ""
+  },
+  {
+   "keyword": "mp3변환기",
+   "title": "mp3 변환기 무료 사이트 3곳, 영상도 될까",
+   "url": "https://blog.naver.com/beompercar/224539638886",
+   "status": "발행완료",
+   "publishedAt": "2027-01-01",
+   "keywordType": "대형빈집"
+  },
+  {
+   "keyword": "넥센타이어렌탈",
+   "title": "넥센타이어 렌탈 가격, 월 7천원 되는 조건",
+   "url": "https://blog.naver.com/beompercar/224539569264",
+   "status": "발행완료",
+   "publishedAt": "2027-01-01",
+   "keywordType": "대형빈집"
+  },
+  {
    "keyword": "네이버번역기",
    "title": "네이버 번역기 쓰는법, 검색창에서 읽어주기까지",
    "url": "https://blog.naver.com/beompercar/224535230602",
@@ -3993,21 +4025,6 @@
    "keywordType": ""
   },
   {
-   "keyword": "pc화면캡쳐",
-   "keywords": [
-    "pc화면캡쳐",
-    "pc화면캡쳐 단축키",
-    "화면캡쳐 단축키",
-    "윈도우 캡처 단축키",
-    "스크린샷 저장 위치",
-    "캡처 도구"
-   ],
-   "title": "pc화면캡쳐 외워둘 핵심 단축키 3가지와 저장 위치",
-   "status": "임시저장",
-   "savedAt": "2027-01-02T01:22+09:00",
-   "keywordType": "대형빈집"
-  },
-  {
    "keyword": "캔바",
    "keywords": [
     "캔바",
@@ -4068,22 +4085,6 @@
     "ES500e"
    ],
    "title": "\"130만원 더 싸다\" 렉서스 ES350e 가격",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": "대형빈집"
-  },
-  {
-   "keyword": "넥센타이어렌탈",
-   "keywords": [
-    "넥센타이어렌탈",
-    "넥센타이어 렌탈 가격",
-    "넥센타이어 렌탈 제휴카드",
-    "넥센타이어 렌탈 장단점",
-    "넥스트레벨",
-    "알뜰케어",
-    "안심케어"
-   ],
-   "title": "넥센타이어 렌탈 가격, 월 7천원 되는 조건",
    "status": "임시저장",
    "savedAt": "2026-12-29T01:40:00+09:00",
    "keywordType": "대형빈집"
@@ -4187,21 +4188,6 @@
     "불법카메라탐지기"
    ],
    "title": "초소형카메라 판매 금지, 합법으로 쓰는 기준",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": ""
-  },
-  {
-   "keyword": "아이폰 비번 변경",
-   "keywords": [
-    "아이폰 비번 변경",
-    "아이폰 암호 변경",
-    "아이폰 비번 바꾸는 법",
-    "아이폰 암호 변경 보안지연",
-    "아이폰 비번 변경 안 됨",
-    "도난당한 기기 보호"
-   ],
-   "title": "아이폰 비번 변경, 보안 지연 1시간 뜰 때",
    "status": "임시저장",
    "savedAt": "2026-12-29T01:40:00+09:00",
    "keywordType": ""
@@ -4533,21 +4519,6 @@
     "갤럭시탭a11 가격"
    ],
    "title": "갤럭시탭 A11 플러스, 5G와 와이파이 가격",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": "대형빈집"
-  },
-  {
-   "keyword": "mp3변환기",
-   "keywords": [
-    "mp3변환기",
-    "무료 mp3 변환기",
-    "mp3 변환기 사이트",
-    "mp4 mp3 변환",
-    "pc mp3 변환기",
-    "m4a mp3 변환"
-   ],
-   "title": "mp3 변환기 무료 사이트 3곳, 영상도 될까",
    "status": "임시저장",
    "savedAt": "2026-12-29T01:40:00+09:00",
    "keywordType": "대형빈집"
