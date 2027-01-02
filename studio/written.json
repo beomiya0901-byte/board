@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02 02:02",
+ "updatedAt": "2027-01-03 03:02",
  "note": "범도리 블로그에 이미 쓴 글(발행·임시저장)의 제목과 핵심 키워드. 추천 키워드가 여기와 겹치면 스튜디오에서 숨긴다. posts는 RSS로 발행 확인된 글(순위 추적용, 발행완료). drafts는 임시저장 글(keyword·title·status·savedAt).",
  "keywords": [
   "00682",
@@ -2068,6 +2068,38 @@
  ],
  "posts": [
   {
+   "keyword": "호스팅케이알",
+   "title": "호스팅케이알 DNS 종료, 1월 15일 전 할 일",
+   "url": "https://blog.naver.com/beompercar/224540813316",
+   "status": "발행완료",
+   "publishedAt": "2027-01-02",
+   "keywordType": "알짜세부"
+  },
+  {
+   "keyword": "에이닷 통화녹음",
+   "title": "에이닷 통화녹음 방법, 아이폰에서 켜는 법",
+   "url": "https://blog.naver.com/beompercar/224540676363",
+   "status": "발행완료",
+   "publishedAt": "2027-01-02",
+   "keywordType": ""
+  },
+  {
+   "keyword": "무료 tts 사이트",
+   "title": "무료 tts 사이트 3곳, 출처 표기 조건까지",
+   "url": "https://blog.naver.com/beompercar/224540560051",
+   "status": "발행완료",
+   "publishedAt": "2027-01-02",
+   "keywordType": ""
+  },
+  {
+   "keyword": "qr코드만들기",
+   "title": "qr코드 만들기 무료, 낙서처럼 예쁜 두들 QR",
+   "url": "https://blog.naver.com/beompercar/224540333068",
+   "status": "발행완료",
+   "publishedAt": "2027-01-02",
+   "keywordType": ""
+  },
+  {
    "keyword": "pc화면캡쳐",
    "title": "pc화면캡쳐 외워둘 핵심 단축키 3가지와 저장 위치",
    "url": "https://blog.naver.com/beompercar/224539976483",
@@ -4054,25 +4086,6 @@
  ],
  "drafts": [
   {
-   "keyword": "qr코드만들기",
-   "keywords": [
-    "qr코드만들기",
-    "큐알코드만들기",
-    "두들qr",
-    "doodle qr",
-    "무료qr코드만들기",
-    "qr코드만들기사이트",
-    "와이파이qr코드만들기",
-    "구글qr코드만들기",
-    "qr코드수정",
-    "qr코드유효기간"
-   ],
-   "title": "qr코드 만들기 무료, 낙서처럼 예쁜 두들 QR",
-   "status": "임시저장",
-   "savedAt": "2027-01-02T01:36+09:00",
-   "keywordType": ""
-  },
-  {
    "keyword": "sk렌트카",
    "keywords": [
     "sk렌트카",
@@ -4162,21 +4175,6 @@
    "keywordType": ""
   },
   {
-   "keyword": "에이닷 통화녹음",
-   "keywords": [
-    "에이닷 통화녹음",
-    "아이폰 에이닷 통화녹음",
-    "에이닷 통화녹음 방법",
-    "에이닷 통화녹음 설정",
-    "에이닷올",
-    "에이닷 통화녹음 안됨"
-   ],
-   "title": "에이닷 통화녹음 방법, 아이폰에서 켜는 법",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": ""
-  },
-  {
    "keyword": "크롬원격데스크탑",
    "keywords": [
     "크롬원격데스크탑",
@@ -4217,21 +4215,6 @@
     "이지온메일 고객센터"
    ],
    "title": "이지온메일 보내는법, 구치소 편지 요금과 기간",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": "알짜세부"
-  },
-  {
-   "keyword": "호스팅케이알",
-   "keywords": [
-    "호스팅케이알",
-    "호스팅케이알 도메인",
-    "호스팅케이알 가격",
-    "호스팅케이알 고객센터",
-    "호스팅케이알 무료 DNS 종료",
-    "네임서버 변경"
-   ],
-   "title": "호스팅케이알 DNS 종료, 1월 15일 전 할 일",
    "status": "임시저장",
    "savedAt": "2026-12-29T01:40:00+09:00",
    "keywordType": "알짜세부"
@@ -4381,21 +4364,6 @@
     "쿠팡플레이 기기 추가"
    ],
    "title": "쿠팡플레이 TV 로그인, QR 코드로 연결하기",
-   "status": "임시저장",
-   "savedAt": "2026-12-29T01:40:00+09:00",
-   "keywordType": ""
-  },
-  {
-   "keyword": "무료 tts 사이트",
-   "keywords": [
-    "무료 tts 사이트",
-    "tts 목소리",
-    "tts",
-    "클로바더빙 무료",
-    "타입캐스트 무료",
-    "일레븐랩스"
-   ],
-   "title": "무료 tts 사이트 3곳, 출처 표기 조건까지",
    "status": "임시저장",
    "savedAt": "2026-12-29T01:40:00+09:00",
    "keywordType": ""
